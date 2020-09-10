@@ -11,9 +11,10 @@ There is an opportunity to review and update the resource to better reflect mobi
 ## Objectives
 
 * Review stories and barriers and update to incorporate more on mobile usage
-* Consider how [Making Content Usable for People with Cognitive and Learning Disabilities](https://www.w3.org/TR/coga-usable/) can inform the personas
+* Review how people with cognitive and learning disabilities are reflected across the resource with alignment to [Making Content Usable for People with Cognitive and Learning Disabilities](https://www.w3.org/TR/coga-usable/) can inform the personas
 * Make more personal possibly including quotes
 * Explore how the resource is presented
+* Align with the development of the new [How People with Disabilities Use the Web videos](https://www.w3.org/WAI/EO/wiki/Video-Based_Resources#Deliverable_3_.28Mar_2021.29:_How_People_with_Disabilities_Use_the_Web)
 * Connect into other newer resources such as perspectives videos
 
 ## Audience
