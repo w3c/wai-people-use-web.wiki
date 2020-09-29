@@ -16,6 +16,7 @@
 | Colour blind | Yes | Yes |
 | Upper limb injury | Yes |
 | Hard of hearing | Yes |
+| Deaf | No | Yes |
 | Blind | Yes |
 | Attention deficit hyperactivity disorder and dyslexia | Yes | Yes |
 | Older adult with multiple conditions | Yes |
@@ -23,3 +24,6 @@
 | Deaf and blind | Yes |
 | Osteoarthritis | No | Yes |
 | Dyspraxia | No | Yes |
+| Alzheimer's | No | Yes |
+| Bipolar Disorder | No | Yes |
+
