@@ -72,7 +72,7 @@ This is an early draft for planning purposes. This will be refined within the ne
 
 Points for review (dates TBC):
 
-* Squirrel review on overall requirements and outcomes - discussed by Chairs on 9th September and given the scope of this pdate, we don't think a survey is necessary for the Requirements.
+* Squirrel review on overall requirements and outcomes
 * Eagle review of suggestions for additional stories, options to change information architecture and early ideas
 * Eagle review of early prototype
 * Starfish review of late stage prototype
