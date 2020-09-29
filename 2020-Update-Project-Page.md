@@ -6,16 +6,17 @@ Review and update the [How People with Disabilities Use the Web](https://www.w3.
 
 ## Background
 
-There is an opportunity to review and update the resource to better reflect mobile web usage which is much more prevalent than when this resource was developed. There is also a need to explore how cognitive impairments are represented within the resource, building on the publication of Making Content Usable for People with Cognitive and Learning Disabilities. The impact of broader WAI design and tone changes also need to be explored to determine how to better reflect the new style in this resource.
+There is an opportunity to review and update the resource to better reflect mobile web usage which is much more prevalent than when this resource was developed. There is also a need to explore how cognitive impairments are covered within the resource, and work with the CGA Task Force to better integrate with Making Content Usable for People with Cognitive and Learning Disabilities. The impact of broader WAI design and tone changes also need to be explored to determine how to better reflect the new style in this resource.
 
 ## Objectives
 
 * Review stories and barriers and update to incorporate more on mobile usage
-* Review how people with cognitive and learning disabilities are reflected across the resource with alignment to [Making Content Usable for People with Cognitive and Learning Disabilities](https://www.w3.org/TR/coga-usable/) can inform the personas
+* Update how people with cognitive and learning disabilities are covered across the resource, and align with [Making Content Usable for People with Cognitive and Learning Disabilities](https://www.w3.org/TR/coga-usable/) in coordination with the COGA Task Force
 * Make more personal possibly including quotes
 * Explore how the resource is presented
 * Align with the development of the new [How People with Disabilities Use the Web videos](https://www.w3.org/WAI/EO/wiki/Video-Based_Resources#Deliverable_3_.28Mar_2021.29:_How_People_with_Disabilities_Use_the_Web)
 * Connect into other newer resources such as perspectives videos
+* Update for WCAG 2.1 and 2.2 (see [Notes on 2.1/2.2 updates](https://github.com/w3c/wai-people-use-web/pull/76/files)
 
 ## Audience
 
@@ -39,6 +40,10 @@ The review will consider the existing resources:
 * [Stories of Web Users](https://www.w3.org/WAI/people-use-web/user-stories/)
 * [Diverse Abilities and Barriers](https://www.w3.org/WAI/people-use-web/abilities-barriers/)
 * [Tools and Techniques](https://www.w3.org/WAI/people-use-web/tools-techniques/)
+
+Additionally, edits for alignment may be needed to the follow page that was previously part of the resource suite before being moved:
+
+* [Accessibility Principles](https://www.w3.org/WAI/fundamentals/accessibility-principles/)
 
 Any recommendations for change will be confined to the content within the existing visual styling of the WAI site.
 Recommendations will be confined to the objectives as outlined above and any feedback already received on the existing resource via [GitHub](https://github.com/w3c/wai-people-use-web/issues).
@@ -67,7 +72,7 @@ This is an early draft for planning purposes. This will be refined within the ne
 
 Points for review (dates TBC):
 
-* Squirrel review on overall requirements and outcomes
+* Squirrel review on overall requirements and outcomes - discussed by Chairs on 9th September and given the scope of this pdate, we don't think a survey is necessary for the Requirements.
 * Eagle review of suggestions for additional stories, options to change information architecture and early ideas
 * Eagle review of early prototype
 * Starfish review of late stage prototype
