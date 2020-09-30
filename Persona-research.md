@@ -9,7 +9,7 @@
 
 ### Related resources
 
-* [An Alphabet of Accessibility Issues](https://the-pastry-box-project.net/anne-gibson/2014-july-310 by Anne Gibson
+* [An Alphabet of Accessibility Issues](https://the-pastry-box-project.net/anne-gibson/2014-july-310) by Anne Gibson
 
 ## Personas represented
 
@@ -26,7 +26,7 @@
 | Dyslexia | (Yes) | Yes | Yes | Yes | Yes | Yes | No |
 | Older adult with multiple conditions | Yes | No | Yes | No | No | Yes | Yes |
 | Down syndrome | Yes | Yes | No | No | No | No | No |
-| Arthritis (Osteo or rheumatoid | No | Yes | Yes | No | No | No | No |
+| Arthritis (Osteo or rheumatoid) | No | Yes | Yes | No | No | No | No |
 | Dyspraxia | No | Yes | No | No | No | No | No |
 | Alzheimer's | No | Yes | No | No | No | No | No |
 | Bipolar Disorder | No | Yes | No | No | No | No | No |
