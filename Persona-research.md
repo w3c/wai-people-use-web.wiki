@@ -15,7 +15,7 @@
 ## Personas represented
 
 | Persona type | W3C | COGA | Barclays | UK GDS | The Big Hack | UK Home Office | Moocap | Rosenfeld |
-| --- | --- | --- | --- | --- | --- | --- | --- |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Colour vision deficiency| Yes | No | Yes | No | No | No | Yes | No |
 | Blind | Yes | No | Yes | Yes | Yes | Yes | Yes | Yes |
 | Partially sighted/Low vision | No | No | Yes | Yes | Yes | Yes | Yes | Yes |
