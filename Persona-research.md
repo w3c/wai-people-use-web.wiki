@@ -1,5 +1,6 @@
 ## Disability persona resources
 
+* [Use Cases/Persona](https://www.w3.org/TR/coga-usable/#persona) - W3C COGA Task Force
 * Diverse Personas from Barclays - [Issue 1](https://businessdisabilityforum.org.uk/download-resource?id=4531&fid=4533), [Issue 2](https://businessdisabilityforum.org.uk/download-resource?id=4534&fid=4522)
 * [Understanding disabilities and impairments: user profiles](https://www.gov.uk/government/publications/understanding-disabilities-and-impairments-user-profiles) from UK Government Digital Service
 * [Designing for disability: quick do's and don'ts](https://bighack.org/how-different-disabilities-impairments-conditions-affect-web-user-experience/) - The Big Hack
@@ -13,23 +14,26 @@
 
 ## Personas represented
 
-| Persona type | W3C | Barclays | UK GDS | The Big Hack | UK Home Office | Moocap | Rosenfeld |
+| Persona type | W3C | COGA | Barclays | UK GDS | The Big Hack | UK Home Office | Moocap | Rosenfeld |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| Colour vision deficiency| Yes | Yes | No | No | No | Yes | No |
-| Blind | Yes | Yes | Yes | Yes | Yes | Yes | Yes |
-| Partially sighted/Low vision | No | Yes | Yes | Yes | Yes | Yes | Yes |
-| Deaf and blind | Yes | No | No | No | No | No | No |
-| Hard of hearing | Yes | No | No | Yes | Yes | Yes | No |
-| Deaf | No | Yes | Yes | No | Yes | Yes | Yes |
-| Cerebral Palsy | No | Yes | No | No | No | No | Yes |
-| Upper limb injury/condition | Yes | No | No | (Yes) | (Yes) | Yes | Yes |
-| Arthritis (Osteo or rheumatoid) | No | Yes | Yes | No | No | No | No |
-| Dyspraxia | No | Yes | No | No | No | No | No |
-| Older adult with multiple conditions | Yes | No | Yes | No | No | Yes | Yes |
-| Attention deficit hyperactivity disorder and dyslexia | Yes | Yes | No | No | No | No | No |
-| Dyslexia | (Yes) | Yes | Yes | Yes | Yes | Yes | No |
-| Alzheimer's | No | Yes | No | No | No | No | No |
-| Bipolar Disorder | No | Yes | No | No | No | No | No |
-| ASC or Asperger's | No | Yes | Yes | Yes | Yes | No | Yes |
-| Down syndrome | Yes | Yes | No | No | No | No | No |
-| Speech impairment | No | No | No | No | No | Yes | No |
+| Colour vision deficiency| Yes | No | Yes | No | No | No | Yes | No |
+| Blind | Yes | No | Yes | Yes | Yes | Yes | Yes | Yes |
+| Partially sighted/Low vision | No | No | Yes | Yes | Yes | Yes | Yes | Yes |
+| Deaf and blind | Yes | No | No | No | No | No | No | No |
+| Hard of hearing | Yes | No | No | No | Yes | Yes | Yes | No |
+| Deaf | No | No | Yes | Yes | No | Yes | Yes | Yes |
+| Cerebral Palsy | No | No | Yes | No | No | No | No | Yes |
+| Upper limb injury/condition | Yes | No | No | No | (Yes) | (Yes) | Yes | Yes |
+| Arthritis (Osteo or rheumatoid) | No | No | Yes | Yes | No | No | No | No |
+| Dyspraxia | No | No | Yes | No | No | No | No | No |
+| Older adult with multiple conditions | Yes | Yes | No | Yes | No | No | Yes | Yes |
+| Attention deficit hyperactivity disorder and dyslexia | Yes | Yes | Yes | No | No | No | No | No |
+| Dyslexia | (Yes) | Yes | Yes | Yes | Yes | Yes | Yes | No |
+| Alzheimer's | No | Yes | Yes | No | No | No | No | No |
+| Bipolar Disorder | No | No | Yes | No | No | No | No | No |
+| ASC or Asperger's | No | Yes | Yes | Yes | Yes | Yes | No | Yes |
+| Down syndrome | Yes | Yes | Yes | No | No | No | No | No |
+| Speech impairment | No | Yes | No | No | No | No | Yes | No |
+| Dyscalculia | No | Yes | No | No | No | No | No | No |
+| Memory loss | No | Yes | No | No | No | No | No | No |
+| Brain injury | No | Yes | No | No | No | No | No | No |
