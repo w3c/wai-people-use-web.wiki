@@ -14,26 +14,27 @@
 
 ## Personas represented
 
-| Persona type | W3C | COGA | Barclays | UK GDS | The Big Hack | UK Home Office | Moocap | Rosenfeld |
-| --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| Colour vision deficiency| Yes | No | Yes | No | No | No | Yes | No |
-| Blind | Yes | No | Yes | Yes | Yes | Yes | Yes | Yes |
-| Partially sighted/Low vision | No | No | Yes | Yes | Yes | Yes | Yes | Yes |
-| Deaf and blind | Yes | No | No | No | No | No | No | No |
-| Hard of hearing | Yes | No | No | No | Yes | Yes | Yes | No |
-| Deaf | No | No | Yes | Yes | No | Yes | Yes | Yes |
-| Cerebral Palsy | No | No | Yes | No | No | No | No | Yes |
-| Upper limb injury/condition | Yes | No | No | No | (Yes) | (Yes) | Yes | Yes |
-| Arthritis (Osteo or rheumatoid) | No | No | Yes | Yes | No | No | No | No |
-| Dyspraxia | No | No | Yes | No | No | No | No | No |
-| Older adult with multiple conditions | Yes | Yes | No | Yes | No | No | Yes | Yes |
-| Attention deficit hyperactivity disorder and dyslexia | Yes | Yes | Yes | No | No | No | No | No |
-| Dyslexia | (Yes) | Yes | Yes | Yes | Yes | Yes | Yes | No |
-| Alzheimer's | No | Yes | Yes | No | No | No | No | No |
-| Bipolar Disorder | No | No | Yes | No | No | No | No | No |
-| ASC or Asperger's | No | Yes | Yes | Yes | Yes | Yes | No | Yes |
-| Down syndrome | Yes | Yes | Yes | No | No | No | No | No |
-| Speech impairment | No | Yes | No | No | No | No | Yes | No |
-| Dyscalculia | No | Yes | No | No | No | No | No | No |
-| Memory loss | No | Yes | No | No | No | No | No | No |
-| Brain injury | No | Yes | No | No | No | No | No | No |
+| Persona type | W3C | COGA | Barclays | UK GDS | The Big Hack | UK Home Office | Moocap | Rosenfeld | Total represented |
+| --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
+| Colour vision deficiency| Yes | No | Yes | No | No | No | Yes | No | 2 |
+| Blind | Yes | No | Yes | Yes | Yes | Yes | Yes | Yes | 7 |
+| Partially sighted/Low vision | No | No | Yes | Yes | Yes | Yes | Yes | Yes | 6 |
+| Deaf and blind | Yes | No | No | No | No | No | No | No | 1 |
+| Hard of hearing | Yes | No | No | No | Yes | Yes | Yes | No | 4 |
+| Deaf | No | No | Yes | Yes | No | Yes | Yes | Yes | 5 |
+| Cerebral Palsy | No | No | Yes | No | No | No | No | Yes | 2 |
+| Upper limb injury/condition | Yes | No | No | No | (Yes) | (Yes) | Yes | Yes | 5 |
+| Arthritis (Osteo or rheumatoid) | No | No | Yes | Yes | No | No | No | No | 2 |
+| Dyspraxia | No | No | Yes | No | No | No | No | No | 1 |
+| Older adult with multiple conditions | Yes | Yes | No | Yes | No | No | Yes | Yes | 5 |
+| Attention deficit hyperactivity disorder and dyslexia | Yes | Yes | Yes | No | No | No | No | No | 3 |
+| Dyslexia | (Yes) | Yes | Yes | Yes | Yes | Yes | Yes | No | 7 |
+| Alzheimer's | No | Yes | Yes | No | No | No | No | No | 2 |
+| Bipolar Disorder | No | No | Yes | No | No | No | No | No | 1 |
+| ASC or Asperger's | No | Yes | Yes | Yes | Yes | Yes | No | Yes | 6 |
+| Down syndrome | Yes | Yes | Yes | No | No | No | No | No | 3 |
+| Speech impairment | No | Yes | No | No | No | No | Yes | No | 1 |
+| Dyscalculia | No | Yes | No | No | No | No | No | No | 1 |
+| Memory loss | No | Yes | No | No | No | No | No | No | 1 |
+| Brain injury | No | Yes | No | No | No | No | No | No | 1 |
+| Total | 8 | 10 | 13 | 7 | 6 | 7 | 9 | 7 | |
