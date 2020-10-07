@@ -1,5 +1,6 @@
 ## Disability persona resources
 
+* [How people with disabilities use the web](https://www.w3.org/WAI/people-use-web/) - W3C WAI
 * [Use Cases/Persona](https://www.w3.org/TR/coga-usable/#persona) - W3C COGA Task Force
 * Diverse Personas from Barclays - [Issue 1](https://businessdisabilityforum.org.uk/download-resource?id=4531&fid=4533), [Issue 2](https://businessdisabilityforum.org.uk/download-resource?id=4534&fid=4522)
 * [Understanding disabilities and impairments: user profiles](https://www.gov.uk/government/publications/understanding-disabilities-and-impairments-user-profiles) from UK Government Digital Service
@@ -14,7 +15,7 @@
 
 ## Personas represented
 
-| Persona type | W3C | COGA | Barclays | UK GDS | The Big Hack | UK Home Office | Moocap | Rosenfeld | Total represented |
+| Persona type | HPWDUTW | COGA | Barclays | UK GDS | The Big Hack | UK Home Office | Moocap | Rosenfeld | Total represented |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
 | Colour vision deficiency| Yes | No | Yes | No | No | No | Yes | No | 2 |
 | Blind | Yes | No | Yes | Yes | Yes | Yes | Yes | Yes | 7 |
