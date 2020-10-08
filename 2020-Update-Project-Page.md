@@ -6,7 +6,7 @@ Review and update the [How People with Disabilities Use the Web](https://www.w3.
 
 ## Background
 
-There is an opportunity to review and update the resource to better reflect mobile web usage which is much more prevalent than when this resource was developed. There is also a need to explore how cognitive impairments are covered within the resource, and work with the CGA Task Force to better integrate with Making Content Usable for People with Cognitive and Learning Disabilities. The impact of broader WAI design and tone changes also need to be explored to determine how to better reflect the new style in this resource.
+There is an opportunity to review and update the resource to better reflect mobile web usage which is much more prevalent than when this resource was developed. There is also a need to explore how cognitive impairments are covered within the resource, and work with the COGA Task Force to better integrate with Making Content Usable for People with Cognitive and Learning Disabilities. The impact of broader WAI design and tone changes also need to be explored to determine how to better reflect the new style in this resource.
 
 ## Objectives
 
