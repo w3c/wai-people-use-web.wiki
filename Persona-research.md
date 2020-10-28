@@ -59,7 +59,6 @@ These observations are in comparison against How People with Disabilities Use th
 
 TBD
 
-
 ## Identified needs and barriers
 
 These are taken from the above documents. As such they may not represent every need but only those that the authors of the above chose to focus on.
