@@ -55,6 +55,9 @@ These observations are in comparison against How People with Disabilities Use th
 * Deaf is present in most other persona sets
 * Three personas from the COGA set of 10 are covered
 * Three personas from COGA are not presented in any other persona sets
+### Recommendations
+
+TBD
 
 
 ## Identified needs and barriers
@@ -120,4 +123,19 @@ Total | 3 | 9 | 6 | 9 | 6 | 7 | 10 | 3 | 5 | 4 | 13 | 12 | 14 | 7 | 2 | 12 | 8 |
 
 ### Observations
 
+These observations are only based on what has been identified from reviewing the available persona resources. They do not represent the whole of anyone's experience.
+
+* 53 needs or barriers were identified across the persona sets.
+* Personas with the highest number of identified needs are dyslexia, older adult, autistic spectrum condition, ADHD and upper limb injury or condition.
+* Needs most reflected across all personas are consistent layout and navigation, plain language, good semantic mark-up, clear logical process, heading structure, icons with associated text and keyboard navigation.
+* 21 needs/barriers are only present in one persona.
+* There are apparent clusters of similar needs across:
+  * Deaf and Hard of hearing
+  * Blind and Deaf and blind
+  * ADHD and Dyslexia
+  * Brain injury and Alzheimer's
+
+### Recommendations
+
 TBD
+
