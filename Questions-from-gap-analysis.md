@@ -28,4 +28,4 @@ Most of the other resources included a persona of either someone with an autisti
 
 The needs and barriers identified were identified from the persona documents. They do not represent a comprehensive analysis of the needs of anyone with the identified condition or impairment.
 
-A question that arises as a result of this approach is whether there are any needs or barriers that have been missed that should be added?
+A question that arises as a result of this approach is whether there are any needs or barriers that have been missed that should be added? For example, there is little about sighted keyboard only users.
