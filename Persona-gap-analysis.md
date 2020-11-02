@@ -55,9 +55,6 @@ These observations are in comparison against How People with Disabilities Use th
 * Deaf is present in most other persona sets
 * Three personas from the COGA set of 10 are covered
 * Three personas from COGA are not presented in any other persona sets
-### Recommendations
-
-TBD
 
 ## Identified needs and barriers
 
@@ -133,8 +130,3 @@ These observations are only based on what has been identified from reviewing the
   * Blind and Deaf and blind
   * ADHD and Dyslexia
   * Brain injury and Alzheimer's
-
-### Recommendations
-
-TBD
-
