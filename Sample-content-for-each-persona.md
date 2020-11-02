@@ -10,9 +10,9 @@
 
 **Online scenarios**: More involved description of two or three online scenarios. This is more of a narrative of use and how web content helps or hinders the person.
 
-**Top tips/Needs**: 3-5 things that this person needs and how they help. Aim to keep these succinct.
-
 **Top barriers**: 3-5 things that cause a problem for this person. Aim to keep these succinct.
+
+**Top tips/Needs**: 3-5 things that this person needs and how they help. Aim to keep these succinct.
 
 **Related resources**: Perspectives videos, Specific Tips for Getting Started, Older Users, Mobile (when available), Cognitive (when available), Success Criteria videos (when available)
 
