@@ -8,7 +8,7 @@
 
 **Assistive technologies used**: Little bit more about any assistive technologies used. This could link to Tools and Techniques or use the content from there about particular assistive technologies. This would include a link to find out more about other assistive technologies and tools that help in this area.
 
-**Online scenarios**: More involved description of two or three online scenarios. This is more of a narrative of use and how web content helps or hinders the person.
+**Online scenarios**: More involved description of two or three online scenarios. This is more of a narrative of use and how web content helps or hinders the person. This would cover particular aspects of online interaction such as login, carousels, video, data tables etc.
 
 **Top barriers**: 3-5 things that cause a problem for this person. Aim to keep these succinct.
 
