@@ -14,7 +14,7 @@
 
 **Top tips/Needs**: 3-5 things that this person needs and how they help. Aim to keep these succinct.
 
-**Related resources**: Perspectives videos, Specific Tips for Getting Started, Older Users, Mobile (when available), Cognitive (when available), Success Criteria videos (when available)
+**Related resources**: Perspectives videos, Specific Tips for Getting Started, Older Users, Mobile (when available), Cognitive (when available), Success Criteria videos (when available), other related personas (e.g. COGA, mobile stories, etc)
 
 **Related principles**: Links into the accessibility principles in the Fundamentals section
 
