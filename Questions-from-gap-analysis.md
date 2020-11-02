@@ -24,6 +24,8 @@ Looking across the range of persona resources reviewed there are two high level 
 
 Most of the other resources included a persona of either someone with an autistic spectrum condition. This story is not included within How People with Disabilities use the Web. There are needs identified within this group that are not reflected in other stories. Should this be a candidate to include?
 
+A broader question is how to decide what to include and exclude? The resource would also look to point to more focused work, such as COGA, to allow for anything that was excluded which might reduce what is necessary to include.
+
 ## Gaps in the needs/barriers
 
 The needs and barriers identified were identified from the persona documents. They do not represent a comprehensive analysis of the needs of anyone with the identified condition or impairment.
