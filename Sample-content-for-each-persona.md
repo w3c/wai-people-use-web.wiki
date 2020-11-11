@@ -1,6 +1,6 @@
 ## Name, short description
 
-**Quote**
+**Quote**: The purpose of adding a quote needs to be clarified.
 
 **Picture and/or video (when available)**
 
