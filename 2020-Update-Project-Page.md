@@ -78,3 +78,13 @@ Points for review (dates TBC):
 * Starfish review of late stage prototype
 * Monkey review of final product
 * Butterfly approval
+
+## Project Pages
+
+* [https://w3c.github.io/wai-people-use-web/people-use-web/mockup/ mockup of draft user stories re-designed]
+* [https://github.com/w3c/wai-people-use-web/wiki/Persona-gap-analysis persona gap analysis]
+** [https://github.com/w3c/wai-people-use-web/wiki/Questions-from-gap-analysis questions from gap analysis]
+
+
+
+
