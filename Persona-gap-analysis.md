@@ -17,6 +17,13 @@ The original purpose was to raise awareness of the different approaches to acces
 * [An Alphabet of Accessibility Issues](https://the-pastry-box-project.net/anne-gibson/2014-july-310) by Anne Gibson
 * [Designing for disability: quick do's and don'ts](https://bighack.org/how-different-disabilities-impairments-conditions-affect-web-user-experience/) - The Big Hack (based on the UK Home Office work)
 
+### Additional resources to review
+
+* Low vision user needs
+* Mobile user needs
+* Media accessibility user requirements
+* XR user needs
+
 
 ## Personas represented
 
