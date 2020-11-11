@@ -19,10 +19,13 @@ The original purpose was to raise awareness of the different approaches to acces
 
 ### Additional resources to review
 
-* Low vision user needs
-* Mobile user needs
-* Media accessibility user requirements
-* XR user needs
+These resources should be reviewed to consider how needs identified within these different areas might need to be reflected in any user stories.
+
+* [Accessibility Requirements for People with Low Vision](https://www.w3.org/TR/low-vision-needs/)
+* [Mobile Accessibility: How WCAG 2.0 and Other W3C/WAI Guidelines Apply to Mobile](http://www.w3.org/TR/mobile-accessibility-mapping/)
+* [Media Accessibility User Requirements](http://w3c.github.io/apa/media-accessibility-reqs/)
+* [RTC Accessibility User Requirements](http://w3c.github.io/apa/raur/)
+* [XR Accessibility User Requirements](http://w3c.github.io/apa/xaur/)
 
 
 ## Personas represented
