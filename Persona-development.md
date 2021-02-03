@@ -10,6 +10,8 @@
 
 ## Impact of barriers
 
+## What myth or stereotype does this persona address?
+
 ## Technologies or adaptations used
 
 ## Online scenarios
