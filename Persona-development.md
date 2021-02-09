@@ -1,5 +1,3 @@
-__TOC__
-
 This is a working document.
 
 # Lee
