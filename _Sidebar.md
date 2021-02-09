@@ -1,5 +1,0 @@
-[Lee](#lee)
-[Alex](#alex)
-[Lee](#lee)
-[Lee](#lee)
-[Lee](#lee)
