@@ -19,15 +19,15 @@ This is a working document.
 
 ## Short description
 
-* Online shopper with color blindness
-* Good contrast
-* Poor colour choices for adjacent colors
+Online shopper with color blindness
 
 ## Personal details
 
 ## Needs or barriers to be included
 
 * Don't use color alone
+* Good contrast
+* Poor colour choices for adjacent colors
 
 ## Impact of barriers
 
