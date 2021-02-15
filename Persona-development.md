@@ -31,15 +31,19 @@ Online shopper with color blindness
 
 ## Impact of barriers
 
-## What myth or stereotype does this persona address?
-
-## Technologies or adaptations used
-
 ## Online scenarios
 
 * Shopping for clothes and considering the color of items
 * Online sports
 * Playing first person shooter with friends
+
+## What myth or stereotype does this persona address?
+
+## Technologies or adaptations used
+
+* High contrast modes/Dark mode
+* Zoom
+* Color filters
 
 ## Related resources
 
