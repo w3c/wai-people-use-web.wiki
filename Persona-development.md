@@ -37,9 +37,20 @@ Online shopper with color blindness
 
 ## Online scenarios
 
+* Shopping for clothes and considering the color of items
+* Online sports
+* Playing first person shooter with friends
+
 ## Related resources
 
-## Related principles
+* Perspective video: [Colors with good contrast](https://www.w3.org/WAI/perspective-videos/contrast/)
+* Getting started: [Provide sufficient contrast between foreground and background](https://www.w3.org/WAI/tips/designing/#provide-sufficient-contrast-between-foreground-and-background)
+* Easy check: [Contrast ratio (“color contrast”)](https://www.w3.org/WAI/test-evaluate/preliminary/#contrast)
+
+## Related principles/success criteria
+
+* [Content is easier to see and hear](https://www.w3.org/WAI/fundamentals/accessibility-principles/#distinguishable)
+* [Success Criteria relating to “contrast”](https://www.w3.org/WAI/WCAG21/quickref/?tags=contrast)
 
 # Alex
 
