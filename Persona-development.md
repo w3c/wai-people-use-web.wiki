@@ -23,13 +23,14 @@ Online shopper with color blindness
 
 ## Personal details
 
-## Needs or barriers to be included
+Does Lee shop on his mobile? Worse when he is out?
+'Online shopper' isn't a whole person, just part of something
 
-* Don't use color alone
-* Good contrast
-* Poor colour choices for adjacent colors
+Lee enjoys shopping for cloths and spending time with his friends. He plays a lot of online games from football to first person shooters.
 
-## Impact of barriers
+Clothes shopping can be a problem when he is looking at different colored clothes and there isn't a description. Lee finds it difficult to tell the difference between red and green. For him they both look browny. Other colors can be difficult as well, especially when he is on his out and about on his mobile. Having a label on colour swatches does help - if it doesn't suit him, his partner will soon tell him anyway!
+
+Lee plays in a fantasy football league with his friends. Sometimes there can be problems with the strip colors but fortunately the description usually makes it clear which team is which.
 
 ## Online scenarios
 
@@ -40,6 +41,15 @@ Online shopper with color blindness
 ## What myth or stereotype does this persona address?
 
 * Color blind does not mean no color perception at all
+* Red/green isn't the only type of color blindness
+
+## Needs or barriers to be included
+
+* Don't use color alone
+* Good contrast
+* Poor colour choices for adjacent colors
+
+## Impact of barriers
 
 ## Technologies or adaptations used
 
