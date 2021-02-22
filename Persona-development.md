@@ -39,6 +39,8 @@ Online shopper with color blindness
 
 ## What myth or stereotype does this persona address?
 
+* Color blind does not mean no color perception at all
+
 ## Technologies or adaptations used
 
 * High contrast modes/Dark mode
