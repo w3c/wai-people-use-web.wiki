@@ -2,8 +2,8 @@ This is a working document.
 
 # Content
 
-* [Lee](#lee)
-* [Alex](#alex)
+* [Lee](#lee) - Kevin
+* [Alex](#alex) - Mark
 * [Martine](#martine)
 * [Ilya](#ilya)
 * [Preety](#preety)
