@@ -80,6 +80,10 @@ Reporter with repetitive stress injury
 
 ## Personal details
 
+## Online scenarios
+
+## What myth or stereotype does this persona address?
+
 ## Needs or barriers to be included
 
 * Control over or no timeouts
@@ -92,11 +96,7 @@ Reporter with repetitive stress injury
 
 ## Impact of barriers
 
-## What myth or stereotype does this persona address?
-
 ## Technologies or adaptations used
-
-## Online scenarios
 
 ## Related resources
 
@@ -114,6 +114,10 @@ Highlights broader benefits of captions and transcripts
 
 ## Personal details
 
+## Online scenarios
+
+## What myth or stereotype does this persona address?
+
 ## Needs or barriers to be included
 
 * Captioning for videos
@@ -126,11 +130,7 @@ Highlights broader benefits of captions and transcripts
 
 ## Impact of barriers
 
-## What myth or stereotype does this persona address?
-
 ## Technologies or adaptations used
-
-## Online scenarios
 
 ## Related resources
 
@@ -148,6 +148,13 @@ Senior staff member who is blind
 
 ## Personal details
 
+## Online scenarios
+
+## What myth or stereotype does this persona address?
+
+* Blind people can't use digital technology
+* Transcripts can be useful for more than just deaf and hard of hearing
+
 ## Needs or barriers to be included
 
 * Alternative text
@@ -162,14 +169,7 @@ Senior staff member who is blind
 
 ## Impact of barriers
 
-## What myth or stereotype does this persona address?
-
-* Blind people can't use digital technology
-* Transcripts can be useful for more than just deaf and hard of hearing
-
 ## Technologies or adaptations used
-
-## Online scenarios
 
 ## Related resources
 
@@ -186,6 +186,12 @@ Senior staff member who is blind
 Middle school student with attention deficit hyperactivity disorder and dyslexia
 
 ## Personal details
+
+## Online scenarios
+
+## What myth or stereotype does this persona address?
+
+* Only blind people use screen readers
 
 ## Needs or barriers to be included
 
@@ -206,13 +212,7 @@ Middle school student with attention deficit hyperactivity disorder and dyslexia
 
 ## Impact of barriers
 
-## What myth or stereotype does this persona address?
-
-* Only blind people use screen readers
-
 ## Technologies or adaptations used
-
-## Online scenarios
 
 ## Related resources
 
@@ -229,6 +229,12 @@ Middle school student with attention deficit hyperactivity disorder and dyslexia
 Retiree with low vision, hand tremor, and mild short-term memory loss
 
 ## Personal details
+
+## Online scenarios
+
+## What myth or stereotype does this persona address?
+
+* Old people don't/can't/won't use digital technology
 
 ## Needs or barriers to be included
 
@@ -248,13 +254,7 @@ Retiree with low vision, hand tremor, and mild short-term memory loss
 
 ## Impact of barriers
 
-## What myth or stereotype does this persona address?
-
-* Old people don't/can't/won't use digital technology
-
 ## Technologies or adaptations used
-
-## Online scenarios
 
 ## Related resources
 
@@ -270,6 +270,10 @@ Retiree with low vision, hand tremor, and mild short-term memory loss
 
 ## Personal details
 
+## Online scenarios
+
+## What myth or stereotype does this persona address?
+
 ## Needs or barriers to be included
 
 * Plain language (currently not included)
@@ -283,11 +287,7 @@ Retiree with low vision, hand tremor, and mild short-term memory loss
 
 ## Impact of barriers
 
-## What myth or stereotype does this persona address?
-
 ## Technologies or adaptations used
-
-## Online scenarios
 
 ## Related resources
 
@@ -303,6 +303,10 @@ Teenager who is deaf and blind
 
 ## Personal details
 
+## Online scenarios
+
+## What myth or stereotype does this persona address?
+
 ## Needs or barriers to be included
 
 * Consistent layout and navigation (currently not included)
@@ -317,11 +321,7 @@ Teenager who is deaf and blind
 
 ## Impact of barriers
 
-## What myth or stereotype does this persona address?
-
 ## Technologies or adaptations used
-
-## Online scenarios
 
 ## Related resources
 
@@ -335,15 +335,15 @@ Teenager who is deaf and blind
 
 ## Personal details
 
+## Online scenarios
+
+## What myth or stereotype does this persona address?
+
 ## Needs or barriers to be included
 
 ## Impact of barriers
 
-## What myth or stereotype does this persona address?
-
 ## Technologies or adaptations used
-
-## Online scenarios
 
 ## Related resources
 
