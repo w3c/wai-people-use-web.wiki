@@ -20,10 +20,12 @@ This is a working document.
 ## Short description
 
 Online shopper with color blindness
+Color blind, young-ish, web-savvy, shops online (item discrimination as well as forms), files his taxes online, plays online games with friends
 
 ## Personal details
 
 Does Lee shop on his mobile? Worse when he is out?
+(not sure mobile affects this persona as much as other personas)
 'Online shopper' isn't a whole person, just part of something
 
 Lee enjoys shopping for cloths and spending time with his friends. He plays a lot of online games from football to first person shooters.
@@ -32,11 +34,14 @@ Clothes shopping can be a problem when he is looking at different colored clothe
 
 Lee plays in a fantasy football league with his friends. Sometimes there can be problems with the strip colors but fortunately the description usually makes it clear which team is which.
 
+It's hard to distinguish required fields and error messages on forms when they are identified by color (often red).
+
 ## Online scenarios
 
 * Shopping for clothes and considering the color of items
 * Online sports
 * Playing first person shooter with friends
+* Filling out forms - spotting required fields and errors/error messages
 
 ## What myth or stereotype does this persona address?
 
@@ -51,6 +56,10 @@ Lee plays in a fantasy football league with his friends. Sometimes there can be 
 
 ## Impact of barriers
 
+* Filling out forms can be tedious
+* Hard to choose the right shirt/necktie
+* (Note that if Lee were female, we might be able to say more, e.g.,finding shoes or a purse to go with an outfit, finding the right shade of lipstick)
+
 ## Technologies or adaptations used
 
 * High contrast modes/Dark mode
@@ -62,6 +71,7 @@ Lee plays in a fantasy football league with his friends. Sometimes there can be 
 * Perspective video: [Colors with good contrast](https://www.w3.org/WAI/perspective-videos/contrast/)
 * Getting started: [Provide sufficient contrast between foreground and background](https://www.w3.org/WAI/tips/designing/#provide-sufficient-contrast-between-foreground-and-background)
 * Easy check: [Contrast ratio (“color contrast”)](https://www.w3.org/WAI/test-evaluate/preliminary/#contrast)
+* Cite the incidence of color blindness
 
 ## Related principles/success criteria
 
@@ -76,13 +86,25 @@ Lee plays in a fantasy football league with his friends. Sometimes there can be 
 
 ## Short description 
 
+* Often under a deadline to file stories
+
 Reporter with repetitive stress injury
+Can we change his occupation? Grocery store clerk or someone who does data entry for an insurance company or hospital billing/records might be more relatable, plus we could work in a money angle, e.g., can't take time off, needs to clock in, perhaps poor health insurance
 
 ## Personal details
+
+* How did he develop his repetitive stress injury? (common condition, very painful, can come on suddenly)
+* Young, often in a hurry, does a lot online - banking, booking travel...., plus his job
+* Because he can use a mouse, he's not very adept at knowing keyboard commands for everything he wants to do
+* Mobile is easier - no pointing device, limited navigation, hand-held so can find a comfortable position
+* Because mobile is often easier, wishes his employer would create a mobile-friendly/responsive site (would fit well for someone who does data entry)
 
 ## Online scenarios
 
 ## What myth or stereotype does this persona address?
+
+* Keyboard navigation is only important to people who can't use a mouse/pointing device
+* We'll get around to developing a mobile-friendly site when the schedule/budget allows it
 
 ## Needs or barriers to be included
 
@@ -93,10 +115,21 @@ Reporter with repetitive stress injury
 * No keyboard traps (currently not included)
 * Saving during long process (currently not included)
 * Visible skip links
+* Focus visible
+* Meaningful sequence
 
 ## Impact of barriers
 
+* Websites time out and he has to start over
+* Doesn't know where he is on a page (focus visible)
+* On new page, has to navigate through long menus (skip link)
+* Takes a long time to get through all content, especially if the link he needs is at the bottom
+* Loses work
+* Link he wants is at the top, on the right but he has to navigate through the entire page to get to it (I have a recent example of this)
+
 ## Technologies or adaptations used
+
+* Navigates only with the keyboard or even more ideal, swiping and tapping on mobile
 
 ## Related resources
 
@@ -111,12 +144,25 @@ Reporter with repetitive stress injury
 ## Short description
 
 Highlights broader benefits of captions and transcripts
+* Deaf since birth
+* Learned sign language as a young child, also reads lips
 
 ## Personal details
 
+* Works out at a gym
+* Doesn't feel different/disabled when on the treadmill because she notices other people watching TV just like her
+* Loves the glamour of Hollywood and grew up watching TV with her parents who would simultaneously sign for her
+* Availability of captions for many shows has given her a sense of independence, doesn't have to rely on someone else to sign
+* Smart appliances with mobile apps that alert her through vibration, visual signals increase her independence
+* Maybe she lives with roommates who don't like the same shows that she does so she retreats to her room to watch TV on her computer or mobile device
+
 ## Online scenarios
 
+* Watches TV and movies
+
 ## What myth or stereotype does this persona address?
+
+* Only people who are deaf benefit from captions and transcripts, vibrating alerts
 
 ## Needs or barriers to be included
 
@@ -129,6 +175,9 @@ Highlights broader benefits of captions and transcripts
 * Use linear, logical layout (currently not included)
 
 ## Impact of barriers
+
+* Can't watch her favorite shows
+* More importantly, doesn't know about audio alerts
 
 ## Technologies or adaptations used
 
