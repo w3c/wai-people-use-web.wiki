@@ -84,7 +84,7 @@ It's hard to distinguish required fields and error messages on forms when they a
 
 ## Short description 
 
-* Often under a deadline to file stories
+Alex is a reporter with repetitive strain injury. She finds it tiring and painful to use a keyboard and mouse for extended periods. She often needs to save her progress and return to it at a later time when she is less tired.
 
 Reporter with repetitive stress injury
 
@@ -100,15 +100,16 @@ Can we change his occupation? Grocery store clerk or someone who does data entry
 
 ## Online scenarios
 
-* Submitting a story via their online portal - no idea how this might work, potentially has a deadline so needs to be done in a hurry
+* Submitting a story via his newspaper's online portal
 * Submitting a timesheet
 * Long online form - tax, health, etc
 * Poor visible focus for links
 
 ## What myth or stereotype does this persona address?
 
-* Keyboard navigation is only important to people who can't use a mouse/pointing device
-* We'll get around to developing a mobile-friendly site when the schedule/budget allows it
+* Not everyone navigates the web using a mouse.
+* Keyboard navigation is only important to people who can't use a mouse/pointing device.
+* We'll get around to developing a mobile-friendly site when the schedule/budget allows it.
 
 ## Needs or barriers to be included
 
@@ -117,7 +118,7 @@ Can we change his occupation? Grocery store clerk or someone who does data entry
 * Limited typing and scrolling
 * Modal windows work properly (currently not included)
 * No keyboard traps (currently not included)
-* Saving during long process (currently not included)
+* Saving during long, multi-step processes (currently not included)
 * Visible skip links
 * Focus visible
 * Meaningful sequence
@@ -129,18 +130,30 @@ Can we change his occupation? Grocery store clerk or someone who does data entry
 * On new page, has to navigate through long menus (skip link)
 * Takes a long time to get through all content, especially if the link he needs is at the bottom
 * Loses work
-* Link he wants is at the top, on the right but he has to navigate through the entire page to get to it (I have a recent example of this)
+* Link he wants is at the top, on the right but he has to navigate through the entire page to get to it because of where the link is in the tab order.
 
 ## Technologies or adaptations used
 
-* Navigates only with the keyboard or even more ideal, swiping and tapping on mobile
-* Voice control software?
+* Alternative Keyboard
+* Vertical Mouse
+* Speech Recognition Software
+* Assistive Touch on mobile
 
 ## Related resources
 
 * Perspective video: [Voice Recognition](https://www.w3.org/WAI/perspective-videos/voice/)
 
 ## Related principles
+
+* Text alternatives for non-text content (Perceivable)
+* Content can be presented in different ways (Perceivable)
+* Functionality is available from a keyboard (Operable)
+* Users have enough time to read and use the content (Operable)
+* Users can easily navigate, find content, and determine where they are (Operable)
+* Content appears and operates in predictable ways (Understandable)
+* Users are helped to avoid and correct mistakes (Understandable)
+* Content is compatible with current and future user tools (Robust)
+
 
 # Martine
 
