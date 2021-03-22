@@ -182,8 +182,9 @@ Alex is a data entry clerk working for a high street bank. He has repetitive str
 
 ## What myth or stereotype does this persona address?
 
-* Only people who are deaf benefit from captions and transcripts, vibrating alerts - covere in perspective videos, think this needs to stick to the individuals
+* Only people who are deaf benefit from captions and transcripts, vibrating alerts - covered in perspective videos, think this needs to stick to the individuals
 * Sign language is a different language and needs to be translated to the local written language
+* Not all people who are Deaf use sign language
 
 ## Needs or barriers to be included
 
