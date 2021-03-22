@@ -84,11 +84,7 @@ It's hard to distinguish required fields and error messages on forms when they a
 
 ## Short description 
 
-Alex is a reporter with repetitive strain injury. She finds it tiring and painful to use a keyboard and mouse for extended periods. She often needs to save her progress and return to it at a later time when she is less tired.
-
-Reporter with repetitive stress injury
-
-Can we change his occupation? Grocery store clerk or someone who does data entry for an insurance company or hospital billing/records might be more relatable, plus we could work in a money angle, e.g., can't take time off, needs to clock in, perhaps poor health insurance (US centric)
+Alex is a data entry clerk working for a high street bank. He has repetitive strain injury. She finds it tiring and painful to use a keyboard and mouse for extended periods. She often needs to save her progress and return to it at a later time when she is less tired. If he perseveres and tried to work through the pain, this can result in him having to call in sick for a day or two until he can rest up and recover. Because he is not paid for sick days, this can impact his monthly income.
 
 ## Personal details
 
