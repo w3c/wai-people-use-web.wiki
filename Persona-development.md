@@ -26,13 +26,9 @@ Color blind, young-ish, web-savvy, shops online (item discrimination as well as 
 
 ## Personal details
 
-Does Lee shop on his mobile? Worse when he is out?
-(not sure mobile affects this persona as much as other personas)
-'Online shopper' isn't a whole person, just part of something
+Lee enjoys shopping for clothes and spending time with his friends. He plays a lot of online games from football to first person shooters.
 
-Lee enjoys shopping for cloths and spending time with his friends. He plays a lot of online games from football to first person shooters.
-
-Clothes shopping can be a problem when he is looking at different colored clothes and there isn't a description. Lee finds it difficult to tell the difference between red and green. For him they both look browny. Other colors can be difficult as well, especially when he is on his out and about on his mobile. Having a label on colour swatches does help - if it doesn't suit him, his partner will soon tell him anyway!
+Clothes shopping can be a problem when he is looking at the colors and there isn't a description. Lee finds it difficult to tell the difference between red and green. For him they both look browny. Other colors can be difficult as well, especially when he is on his out and about on his mobile. Having a label on colour swatches does help - if it doesn't suit him, his partner will soon tell him anyway!
 
 Lee plays in a fantasy football league with his friends. Sometimes there can be problems with the strip colors but fortunately the description usually makes it clear which team is which.
 
@@ -59,12 +55,12 @@ It's hard to distinguish required fields and error messages on forms when they a
 ## Impact of barriers
 
 * Filling out forms can be tedious
-* Hard to choose the right shirt/necktie
-* (Note that if Lee were female, we might be able to say more, e.g.,finding shoes or a purse to go with an outfit, finding the right shade of lipstick)
+* Hard to choose the right shirt/necktie/top/jacket
+* Note that if Lee were female, we might be able to say more, e.g.,finding shoes or a purse to go with an outfit, finding the right shade of lipstick
 
 ## Technologies or adaptations used
 
-* High contrast modes/Dark mode
+* High contrast mode/Dark mode
 * Zoom
 * Color filters
 
@@ -91,17 +87,23 @@ It's hard to distinguish required fields and error messages on forms when they a
 * Often under a deadline to file stories
 
 Reporter with repetitive stress injury
-Can we change his occupation? Grocery store clerk or someone who does data entry for an insurance company or hospital billing/records might be more relatable, plus we could work in a money angle, e.g., can't take time off, needs to clock in, perhaps poor health insurance
+
+Can we change his occupation? Grocery store clerk or someone who does data entry for an insurance company or hospital billing/records might be more relatable, plus we could work in a money angle, e.g., can't take time off, needs to clock in, perhaps poor health insurance (US centric)
 
 ## Personal details
 
 * How did he develop his repetitive stress injury? (common condition, very painful, can come on suddenly)
-* Young, often in a hurry, does a lot online - banking, booking travel...., plus his job
-* Because he can use a mouse, he's not very adept at knowing keyboard commands for everything he wants to do
-* Mobile is easier - no pointing device, limited navigation, hand-held so can find a comfortable position
-* Because mobile is often easier, wishes his employer would create a mobile-friendly/responsive site (would fit well for someone who does data entry)
+* Young, often in a hurry, does a lot online - banking, booking travel...., plus his job - need to watch the stereotype of young = digitally savvy
+* Because he can use a mouse, he's not very adept at knowing keyboard commands for everything he wants to do - this might be more historically, learned to use a mouse with limited keyboard shortcuts, needing to relearn how he does things
+* Mobile is easier - no pointing device, limited navigation, hand-held so can find a comfortable position, comes with it's own limitations
+* Because mobile is often easier, wishes his employer would create a mobile-friendly/responsive site (would fit well for someone who does data entry) - mobile friendly work environement, digital workplace tooling
 
 ## Online scenarios
+
+* Submitting a story via their online portal - no idea how this might work, potentially has a deadline so needs to be done in a hurry
+* Submitting a timesheet
+* Long online form - tax, health, etc
+* Poor visible focus for links
 
 ## What myth or stereotype does this persona address?
 
@@ -132,8 +134,11 @@ Can we change his occupation? Grocery store clerk or someone who does data entry
 ## Technologies or adaptations used
 
 * Navigates only with the keyboard or even more ideal, swiping and tapping on mobile
+* Voice control software?
 
 ## Related resources
+
+* Perspective video: [Voice Recognition](https://www.w3.org/WAI/perspective-videos/voice/)
 
 ## Related principles
 
@@ -145,7 +150,7 @@ Can we change his occupation? Grocery store clerk or someone who does data entry
 
 ## Short description
 
-Highlights broader benefits of captions and transcripts
+* Highlights broader benefits of captions and transcripts - possibly, but it might be better to stick to the individual
 * Deaf since birth
 * Learned sign language as a young child, also reads lips
 
@@ -154,17 +159,22 @@ Highlights broader benefits of captions and transcripts
 * Works out at a gym
 * Doesn't feel different/disabled when on the treadmill because she notices other people watching TV just like her
 * Loves the glamour of Hollywood and grew up watching TV with her parents who would simultaneously sign for her
-* Availability of captions for many shows has given her a sense of independence, doesn't have to rely on someone else to sign
-* Smart appliances with mobile apps that alert her through vibration, visual signals increase her independence
+* Availability of captions for many shows has given her a sense of independence, doesn't have to rely on someone else to sign - reading speed?
+* Smart appliances with mobile apps that alert her through vibration, visual signals increase her independence - physical example
 * Maybe she lives with roommates who don't like the same shows that she does so she retreats to her room to watch TV on her computer or mobile device
+* Impact on learning
+* How auto-captioning has changed things but still not ideal
 
 ## Online scenarios
 
 * Watches TV and movies
+* Video conferences with colleagues/friends/family
+* Reading long blocks of text
 
 ## What myth or stereotype does this persona address?
 
-* Only people who are deaf benefit from captions and transcripts, vibrating alerts
+* Only people who are deaf benefit from captions and transcripts, vibrating alerts - covere in perspective videos, think this needs to stick to the individuals
+* Sign language is a different language and needs to be translated to the local written language
 
 ## Needs or barriers to be included
 
@@ -180,12 +190,28 @@ Highlights broader benefits of captions and transcripts
 
 * Can't watch her favorite shows
 * More importantly, doesn't know about audio alerts
+* Can't participate in unsigned lectures
+* Long texts can be tiring
+* Complicated or unusual words may not translate to sign language that well
+* Would a young version of Martine have more difficulty with language - less time learning second language?
 
 ## Technologies or adaptations used
 
+* (Auto) captions
+* Transcripts
+
 ## Related resources
 
+* Perspective video: [Video Captions](https://www.w3.org/WAI/perspective-videos/captions/)
+
 ## Related principles
+
+* [Text alternatives for non-text content (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#alternatives)
+* [Captions and other alternatives for multimedia (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#captions)
+* [Content is easier to see and hear (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#distinguishable)
+* [Content is readable and understandable (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#readable)
+* [Success Criteria relating to “captions”](https://www.w3.org/WAI/WCAG21/quickref/?tags=captions)
+
 
 # Ilya
 
@@ -199,7 +225,19 @@ Senior staff member who is blind
 
 ## Personal details
 
+* Senior accountant
+* Staff training
+* Presentations
+* Enjoys travel and holidays
+* Hobby with online community - knitting, cooking, ?
+
 ## Online scenarios
+
+* Workplace software - accountancy package/time tracking/holiday booking
+* Video conference chat interface
+* Flight bookings
+* Uses transcripts to listen to content more quickly with screen reader
+* CAPTCHA
 
 ## What myth or stereotype does this persona address?
 
@@ -220,11 +258,34 @@ Senior staff member who is blind
 
 ## Impact of barriers
 
+* Missing things in meetings
+* Takes longer to use work systems - frustration, irritation
+* Tries hard to avoid being a burden to colleagues
+
 ## Technologies or adaptations used
+
+* Screen reader
+* Screen magnifier
+* Mobile screen reader
+* Mobile voice assistant
 
 ## Related resources
 
+* Perspective video: []()
+
 ## Related principles
+
+* [Text alternatives for non-text content (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#alternatives)
+* [Captions and other alternatives for multimedia (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#captions)
+* [Content can be presented in different ways (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#adaptable)
+* [Content is easier to see and hear (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#distinguishable)
+* [Functionality is available from a keyboard (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#keyboard)
+* [Users can easily navigate, find content, and determine where they are (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#navigable)
+* [Content is readable and understandable (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#readable)
+* [Content appears and operates in predictable ways (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#predictable)
+* [Content is compatible with current and future user tools (Robust)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#compatible)
+
+* [Success Criteria relating to “captions”](https://www.w3.org/WAI/WCAG21/quickref/?tags=captions)
 
 # Preety
 
@@ -238,7 +299,17 @@ Middle school student with attention deficit hyperactivity disorder and dyslexia
 
 ## Personal details
 
+* Anxiety around using online services
+* Support from friends and family
+* Headaches from high contrast colors with white background - worse on mobile?
+
 ## Online scenarios
+
+* Digital libary
+* Colour
+* Extensive text
+* Confusing heading structure
+* Plain language
 
 ## What myth or stereotype does this persona address?
 
@@ -263,11 +334,24 @@ Middle school student with attention deficit hyperactivity disorder and dyslexia
 
 ## Impact of barriers
 
+* Frustration
+* Anxiety at doing the wrong thing, particularly with financial interactions
+* Unable to complete forms
+
 ## Technologies or adaptations used
 
 ## Related resources
 
 ## Related principles
+
+* [Text alternatives for non-text content (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#alternatives)
+* [Content can be presented in different ways (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#adaptable)
+* [Users have enough time to read and use the content (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#time)
+* [Users can easily navigate, find content, and determine where they are (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#navigable)
+* [Content is readable and understandable (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#readable)
+* [Content appears and operates in predictable ways (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#predictable)
+* [Users are helped to avoid and correct mistakes (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#tolerant)
+* [Content is compatible with current and future user tools (Robust)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#compatible)
 
 # Yun
 
