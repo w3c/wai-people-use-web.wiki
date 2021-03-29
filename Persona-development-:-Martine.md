@@ -1,0 +1,68 @@
+## Quote ideas
+
+> Most people don't realise that sign language is a completely different language. I can read text but it is hard as I am always translating from my native language.
+
+## Short description
+
+* Highlights broader benefits of captions and transcripts - possibly, but it might be better to stick to the individual
+* Deaf since birth
+* Learned sign language as a young child, also reads lips
+
+## Personal details
+
+* Works out at a gym
+* Doesn't feel different/disabled when on the treadmill because she notices other people watching TV just like her
+* Loves the glamour of Hollywood and grew up watching TV with her parents who would simultaneously sign for her
+* Availability of captions for many shows has given her a sense of independence, doesn't have to rely on someone else to sign - reading speed?
+* Smart appliances with mobile apps that alert her through vibration, visual signals increase her independence - physical example
+* Maybe she lives with roommates who don't like the same shows that she does so she retreats to her room to watch TV on her computer or mobile device
+* Impact on learning
+* How auto-captioning has changed things but still not ideal
+
+## Online scenarios
+
+* Watches TV and movies
+* Video conferences with colleagues/friends/family
+* Reading long blocks of text
+
+## What myth or stereotype does this persona address?
+
+* Only people who are deaf benefit from captions and transcripts, vibrating alerts - covered in perspective videos, think this needs to stick to the individuals
+* Sign language is a different language and needs to be translated to the local written language
+* Not all people who are Deaf use sign language
+
+## Needs or barriers to be included
+
+* Captioning for videos
+* Glossary of technical terms (currently not included)
+* Heading structure (currently not included)
+* Plain language (currently not included)
+* Sign language
+* Transcripts for audio and video
+* Use linear, logical layout (currently not included)
+
+## Impact of barriers
+
+* Can't watch her favorite shows
+* More importantly, doesn't know about audio alerts
+* Can't participate in unsigned lectures
+* Long texts can be tiring
+* Complicated or unusual words may not translate to sign language that well
+* Would a young version of Martine have more difficulty with language - less time learning second language?
+
+## Technologies or adaptations used
+
+* (Auto) captions
+* Transcripts
+
+## Related resources
+
+* Perspective video: [Video Captions](https://www.w3.org/WAI/perspective-videos/captions/)
+
+## Related principles
+
+* [Text alternatives for non-text content (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#alternatives)
+* [Captions and other alternatives for multimedia (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#captions)
+* [Content is easier to see and hear (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#distinguishable)
+* [Content is readable and understandable (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#readable)
+* [Success Criteria relating to “captions”](https://www.w3.org/WAI/WCAG21/quickref/?tags=captions)
