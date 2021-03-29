@@ -1,5 +1,7 @@
 This is a working document.
 
+**We need to be careful with the myths. We should list either the myth (i.e. the misconception) or the truth. Currently we mix and match.**
+
 See also [WCAG 2 Videos](https://wai-wcag-videos.netlify.app/overview/)
 
 # Content
@@ -109,7 +111,7 @@ Alex is a data entry clerk working for a high street bank. He has repetitive str
 
 * Not everyone navigates the web using a mouse.
 * Keyboard navigation is only important to people who can't use a mouse/pointing device.
-* We'll get around to developing a mobile-friendly site when the schedule/budget allows it.
+* We can get around to developing a mobile-friendly site when the schedule/budget allows it.
 
 ## Needs or barriers to be included
 
@@ -159,7 +161,7 @@ Alex is a data entry clerk working for a high street bank. He has repetitive str
 
 ## Quote ideas
 
-> Most people don't realise that sign language is a completely different language. I can read text but it is hard as I am always translating from my native language 
+> Most people don't realise that sign language is a completely different language. I can read text but it is hard as I am always translating from my native language.
 
 ## Short description
 
@@ -231,7 +233,7 @@ Alex is a data entry clerk working for a high street bank. He has repetitive str
 
 ## Quote ideas
 
-> My mobile phone is great - I can do so much because the accessibility and screenreader are all built in. Shame I can't access our corporate systems with it!
+> My mobile phone is great - I can do so much because the accessibility and screen reader are all built in. Shame I can't access our corporate systems with it!
 
 ## Short description
 
