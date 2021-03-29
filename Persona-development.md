@@ -415,9 +415,11 @@ Retiree with low vision, hand tremor, and mild short-term memory loss
 
 ## Quote ideas
 
+> I love to do my shopping. It is good to go into my shop but there are too many choices. Using my phone means I only see what I like.
+
 ## Short description
 
-> I love to do my shopping. It is good to go into my shop but there are too many choices. Using my phone means I only see what I like.
+supermarket assistant with Down syndrome
 
 ## Personal details
 
