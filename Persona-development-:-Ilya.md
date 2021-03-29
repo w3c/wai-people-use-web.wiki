@@ -1,0 +1,70 @@
+## Quote ideas
+
+> My mobile phone is great - I can do so much because the accessibility and screen reader are all built in. Shame I can't access our corporate systems with it!
+
+## Short description
+
+Senior staff member who is blind
+
+## Personal details
+
+* Senior accountant
+* Staff training
+* Presentations
+* Enjoys travel and holidays
+* Hobby with online community - knitting, cooking, ?
+
+## Online scenarios
+
+* Workplace software - accountancy package/time tracking/holiday booking
+* Video conference chat interface
+* Flight bookings
+* Uses transcripts to listen to content more quickly with screen reader
+* CAPTCHA
+
+## What myth or stereotype does this persona address?
+
+* Blind people can't use digital technology
+* Transcripts can be useful for more than just deaf and hard of hearing
+
+## Needs or barriers to be included
+
+* Alternative text
+* Audio and video transcripts (currently not included)
+* Consistent layout and navigation (currently not included)
+* Good semantic mark up
+* Heading structure (currently not included)
+* Keyboard navigation (currently not included)
+* New content appearing on-screen (currently not included)
+* No image based CAPTCHA (currently not included)
+* No keyboard traps
+
+## Impact of barriers
+
+* Missing things in meetings
+* Takes longer to use work systems - frustration, irritation
+* Tries hard to avoid being a burden to colleagues
+
+## Technologies or adaptations used
+
+* Screen reader
+* Screen magnifier
+* Mobile screen reader
+* Mobile voice assistant
+
+## Related resources
+
+* Perspective video: []()
+
+## Related principles
+
+* [Text alternatives for non-text content (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#alternatives)
+* [Captions and other alternatives for multimedia (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#captions)
+* [Content can be presented in different ways (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#adaptable)
+* [Content is easier to see and hear (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#distinguishable)
+* [Functionality is available from a keyboard (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#keyboard)
+* [Users can easily navigate, find content, and determine where they are (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#navigable)
+* [Content is readable and understandable (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#readable)
+* [Content appears and operates in predictable ways (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#predictable)
+* [Content is compatible with current and future user tools (Robust)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#compatible)
+* [Success Criteria relating to “captions”](https://www.w3.org/WAI/WCAG21/quickref/?tags=captions)
