@@ -1,0 +1,63 @@
+## Quote ideas
+
+> The screen reader helps me focus on what I am reading. I don't use it all the time but for long text it is super helpful
+
+## Short description
+
+Middle school student with attention deficit hyperactivity disorder and dyslexia
+
+## Personal details
+
+* Anxiety around using online services
+* Support from friends and family
+* Headaches from high contrast colors with white background - worse on mobile?
+
+## Online scenarios
+
+* Digital libary
+* Colour
+* Extensive text
+* Confusing heading structure
+* Plain language
+
+## What myth or stereotype does this persona address?
+
+* Only blind people use screen readers
+
+## Needs or barriers to be included
+
+* Clear logical process (currently not included)
+* Controls to adjust content presentation (currently not included)
+* Don't underline, capitalise or use italics (currently not included)
+* Good contrast (currently not included)
+* Good semantic mark up
+* Good use of whitespace (currently not included)
+* Heading structure (currently not included)
+* Icons with associated text (currently not included)
+* No distracting or moving content
+* Plain language (currently not included)
+* Provide spelling suggestions
+* Simple design (currently not included)
+* Use images to support text (currently not included)
+* Use simple sentences and bullets (currently not included)
+
+## Impact of barriers
+
+* Frustration
+* Anxiety at doing the wrong thing, particularly with financial interactions
+* Unable to complete forms
+
+## Technologies or adaptations used
+
+## Related resources
+
+## Related principles
+
+* [Text alternatives for non-text content (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#alternatives)
+* [Content can be presented in different ways (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#adaptable)
+* [Users have enough time to read and use the content (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#time)
+* [Users can easily navigate, find content, and determine where they are (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#navigable)
+* [Content is readable and understandable (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#readable)
+* [Content appears and operates in predictable ways (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#predictable)
+* [Users are helped to avoid and correct mistakes (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#tolerant)
+* [Content is compatible with current and future user tools (Robust)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#compatible)
