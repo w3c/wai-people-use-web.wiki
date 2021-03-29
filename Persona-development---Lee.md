@@ -1,0 +1,64 @@
+## Quote ideas
+
+> I often miss items on sale because it is hard for me to spot the red labels used to show those things
+
+## Short description
+
+Online shopper with color blindness
+Color blind, young-ish, web-savvy, shops online (item discrimination as well as forms), files his taxes online, plays online games with friends
+
+## Personal details
+
+Lee enjoys shopping for clothes and spending time with his friends. He plays a lot of online games from football to first person shooters.
+
+Clothes shopping can be a problem when he is looking at the colors and there isn't a description. Lee finds it difficult to tell the difference between red and green. For him they both look browny. Other colors can be difficult as well, especially when he is on his out and about on his mobile. Having a label on colour swatches does help - if it doesn't suit him, his partner will soon tell him anyway!
+
+Lee plays in a fantasy football league with his friends. Sometimes there can be problems with the strip colors but fortunately the description usually makes it clear which team is which.
+
+It's hard to distinguish required fields and error messages on forms when they are identified by color (often red).
+
+## Online scenarios
+
+* Shopping for clothes and considering the color of items
+* Online sports
+* Playing first person shooter with friends
+* Filling out forms - spotting required fields and errors/error messages
+
+**Problem:** When I select a color choice there is nothing to help me differentiate between the colors.
+
+**Works well:** The color choices are shown with a descriptive name. The good sites have a link to a slightly longer description of the colour.
+
+## What myth or stereotype does this persona address?
+
+* Color blind does not mean no color perception at all
+* Red/green isn't the only type of color blindness
+
+## Needs or barriers to be included
+
+* Don't use color alone
+* Good contrast
+* Poor colour choices for adjacent colors
+
+## Impact of barriers
+
+* Filling out forms can be tedious
+* Hard to choose the right shirt/necktie/top/jacket
+* Note that if Lee were female, we might be able to say more, e.g.,finding shoes or a purse to go with an outfit, finding the right shade of lipstick
+
+## Technologies or adaptations used
+
+* High contrast mode/Dark mode
+* Zoom
+* Color filters
+
+## Related resources
+
+* Perspective video: [Colors with good contrast](https://www.w3.org/WAI/perspective-videos/contrast/)
+* Getting started: [Provide sufficient contrast between foreground and background](https://www.w3.org/WAI/tips/designing/#provide-sufficient-contrast-between-foreground-and-background)
+* Easy check: [Contrast ratio (“color contrast”)](https://www.w3.org/WAI/test-evaluate/preliminary/#contrast)
+* Cite the incidence of color blindness
+
+## Related principles/success criteria
+
+* [Content is easier to see and hear](https://www.w3.org/WAI/fundamentals/accessibility-principles/#distinguishable)
+* [Success Criteria relating to “contrast”](https://www.w3.org/WAI/WCAG21/quickref/?tags=contrast)
