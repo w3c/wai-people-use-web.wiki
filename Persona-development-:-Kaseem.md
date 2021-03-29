@@ -1,0 +1,62 @@
+## Quote ideas
+
+## Short description
+
+Kaseem is a teenager who is deaf and recently became legally blind too, which means she can see only small portions of a screen and read text when it is significantly enlarged.
+
+## Personal details
+
+## Online scenarios
+
+**Problem:** Some shopping sites I visit have completely different styles for different sections. It takes me a while to work out where everything is in each section which is really frustrating.
+
+**Works well:** The shopping website I use has the same layout on all of it's sections which makes it easy to work my way around pages
+
+**Problem:** Some videos only have embedded captions which I can't access easily
+
+**Works well:** Having a transcript is a big help. It is much easier for me to read with my Braille device
+
+**Problem:** If a site has a CAPTCHA that uses images or audio then I just can't use it - it can take me ages to work out the image and I can't hear the audio alternative
+
+**Works well:** No CAPTCHA is best but sometimes there are simple things that ask a really easy question
+
+**Problem:** A date picker that pops up when I tab to a date entry field but I can't use the date picker as it doesn't work with the keyboard.
+
+**Works well:** I can tab through dates in a date picker using my keyboard. -- Might be better with an alternative scenario as this is more easily addressed by allowing text entry (KW)
+
+**Problem:** I needed to add my previous address into an application form, but nothing happened when I pressed the 'Add new address' button. I don't know where the new address fields might have been added to the page.
+
+**Works well:** When I press the 'Add new address' button, I am taken to the form fields that have just been added above the button.
+
+**Problem:** 
+
+## What myth or stereotype does this persona address?
+
+## Needs or barriers to be included
+
+* Consistent layout and navigation (currently not included)
+* Content zooms
+* Audio and video transcripts (currently not included)
+* No image based CAPTCHA (currently not included)
+* Good semantic mark up
+* Keyboard navigation (currently not included)
+* New content appearing on-screen (currently not included)
+* No keyboard traps (currently not included)
+* Visible skip links (currently not included)
+
+## Impact of barriers
+
+## Technologies or adaptations used
+
+## Related resources
+
+## Related principles
+
+* [Text alternatives for non-text content (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#alternatives)
+* [Alternatives for audio and video content (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#captions)
+* [Content can be presented in different ways (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#adaptable)
+* [Content is easier to see and hear (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#distinguishable)
+* [Users have enough time to read and use the content (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#time)
+* [Users can easily navigate, find content, and determine where they are (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#navigable)
+* [Content appears and operates in predictable ways (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#predictable)
+* [Content is compatible with current and future user tools (Robust)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#compatible)
