@@ -1,11 +1,12 @@
 ## Quote ideas
 
-> I often miss items on sale because it is hard for me to spot the red labels used to show those things
+> I often miss items on sale because it is hard for me to spot the red labels used to show those things.
+> Sometimes filling out forms (or checking out to buy something) is tricky because if I leave something out they show it in red and it's hard for me to see it.
 
 ## Short description
 
 Online shopper with color blindness
-Color blind, young-ish, web-savvy, shops online (item discrimination as well as forms), files his taxes online, plays online games with friends
+Color blind, young-ish, shops online (item discrimination as well as forms), files his taxes online, plays online games with friends
 
 ## Personal details
 
@@ -23,10 +24,15 @@ It's hard to distinguish required fields and error messages on forms when they a
 * Online sports
 * Playing first person shooter with friends
 * Filling out forms - spotting required fields and errors/error messages
+* Stocks app uses red and green trendlines to show which are gaining and which are losing in value but unless the line is really going up or down, it's hard to distinguish.
 
 **Problem:** When I select a color choice there is nothing to help me differentiate between the colors.
 
 **Works well:** The color choices are shown with a descriptive name. The good sites have a link to a slightly longer description of the colour.
+
+**Problem:** When filling out a form online, required fields are marked with a red outline. Also if there's an error, they note where it is with a red outline.
+
+**Works well:** In addition to color, use an asterisk or words to idenfity required fields and errors.
 
 ## What myth or stereotype does this persona address?
 
@@ -50,6 +56,7 @@ It's hard to distinguish required fields and error messages on forms when they a
 * High contrast mode/Dark mode
 * Zoom
 * Color filters
+* iOS: Differentiate without color, Smart invert, Classic invert, Color filters, Increase contrast, Reduce transparency(?)
 
 ## Related resources
 
