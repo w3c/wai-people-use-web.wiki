@@ -31,6 +31,7 @@ Senior staff member who is blind
 
 * Alternative text
 * Audio and video transcripts (currently not included)
+* Audio description
 * Consistent layout and navigation (currently not included)
 * Good semantic mark up
 * Heading structure (currently not included)
@@ -38,6 +39,14 @@ Senior staff member who is blind
 * New content appearing on-screen (currently not included)
 * No image based CAPTCHA (currently not included)
 * No keyboard traps
+* Meaningful sequence
+* Instructions don't rely on size, shape, or visual location
+* Don't use color along
+* Don's use images of text
+* Skip links
+* Link purpose
+* Language identified
+* Form labels
 
 ## Impact of barriers
 
@@ -49,8 +58,10 @@ Senior staff member who is blind
 
 * Screen reader
 * Screen magnifier
+* Braille display
 * Mobile screen reader
-* Mobile voice assistant
+* Mobile voice assistant - Spoken content, Siri, Alexa
+* Mobile braille
 
 ## Related resources
 
