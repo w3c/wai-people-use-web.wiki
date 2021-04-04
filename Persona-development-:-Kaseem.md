@@ -1,10 +1,14 @@
 ## Quote ideas
 
+"I love watching videos and when they have captions that I can make large, I can follow the dialogue."
+
 ## Short description
 
 Kaseem is a teenager who is deaf and recently became legally blind too, which means she can see only small portions of a screen and read text when it is significantly enlarged.
 
 ## Personal details
+
+* In high school
 
 ## Online scenarios
 
@@ -32,21 +36,37 @@ Kaseem is a teenager who is deaf and recently became legally blind too, which me
 
 ## What myth or stereotype does this persona address?
 
+* People who are deaf and blind can't use technology
+
 ## Needs or barriers to be included
 
 * Consistent layout and navigation (currently not included)
 * Content zooms
 * Audio and video transcripts (currently not included)
+* Captions that can be made larg
 * No image based CAPTCHA (currently not included)
 * Good semantic mark up
 * Keyboard navigation (currently not included)
 * New content appearing on-screen (currently not included)
 * No keyboard traps (currently not included)
 * Visible skip links (currently not included)
+* Meaningful sequence
+* Sensory charactistics 
+* Resize text
+* Enough time
+* Sufficient contrast
+* Focus order
+* Link purpose
+* Headings and labels
+* Focus visible
 
 ## Impact of barriers
 
 ## Technologies or adaptations used
+
+* Captions
+* Transcripts
+* Mobile - Speak Selection, Bold Text, Larger Text, Increase Contrast, Color Invert
 
 ## Related resources
 
