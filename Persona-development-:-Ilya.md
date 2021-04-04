@@ -25,7 +25,9 @@ Senior staff member who is blind
 ## What myth or stereotype does this persona address?
 
 * Blind people can't use digital technology
-* Transcripts can be useful for more than just deaf and hard of hearing
+* People who are blind can't see anything
+* Transcripts are only useful for people who are deaf or hard of hearing
+* People who are blind can't appreciate/don't care about pictures and images
 
 ## Needs or barriers to be included
 
@@ -41,8 +43,8 @@ Senior staff member who is blind
 * No keyboard traps
 * Meaningful sequence
 * Instructions don't rely on size, shape, or visual location
-* Don't use color along
-* Don's use images of text
+* Don't use color alone
+* Don't use images of text
 * Skip links
 * Link purpose
 * Language identified
