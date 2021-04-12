@@ -1,7 +1,5 @@
 This is a working document.
 
-**We need to be careful with the myths. We should list either the myth (i.e. the misconception) or the truth. Currently we mix and match.**
-
 See also [WCAG 2 Videos](https://wai-wcag-videos.netlify.app/overview/)
 
 # Content
@@ -41,3 +39,7 @@ Status may also include some specific notes as to what is currently required.
 |Preety    |Draft    |Draft   |Draft     |Draft       |Draft   |Draft   |Draft    |       |            |Draft        |
 |Yun       |Draft    |Draft   |Draft     |Draft       |Draft   |Draft   |         |Draft  |Draft       |Draft        |
 |Luis      |Draft    |Draft   |Draft     |Draft       |Draft   |Draft   |Draft    |Draft  |            |             |
+
+# Notes
+
+* Myths - these could either be presented as the myth (that is the misconception, for example, older adults can't/don't/won't use digital technology) or the truth which the myth is based on (for example, red/green isn't the only type of color blindness). We need to be clear how we are presenting and using these - the myths aren't for inclusion as a section with in the final document but they do inform the writing of problem statements and detailed story.
