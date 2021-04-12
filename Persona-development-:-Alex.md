@@ -50,10 +50,12 @@ Alex is a data entry clerk working for a high street bank. He has repetitive str
 
 ## Technologies or adaptations used
 
-* Alternative Keyboard
-* Vertical Mouse
-* Speech Recognition Software
-* Assistive Touch on mobile
+* [Accelerators (Input)](https://www.w3.org/WAI/people-use-web/tools-techniques/#input)
+* [Alternative keyboard and mouse (Input)](https://www.w3.org/WAI/people-use-web/tools-techniques/#input)
+* [Speech recognition (Input)](https://www.w3.org/WAI/people-use-web/tools-techniques/#input)
+* [Word prediction (Input)](https://www.w3.org/WAI/people-use-web/tools-techniques/#input)
+* [Keyboard navigation (Interaction)](https://www.w3.org/WAI/people-use-web/tools-techniques/#interaction)
+* [Skip links (Interation)](https://www.w3.org/WAI/people-use-web/tools-techniques/#interaction)
 
 ## Related resources
 
@@ -61,11 +63,11 @@ Alex is a data entry clerk working for a high street bank. He has repetitive str
 
 ## Related principles
 
-* Text alternatives for non-text content (Perceivable)
-* Content can be presented in different ways (Perceivable)
-* Functionality is available from a keyboard (Operable)
-* Users have enough time to read and use the content (Operable)
-* Users can easily navigate, find content, and determine where they are (Operable)
-* Content appears and operates in predictable ways (Understandable)
-* Users are helped to avoid and correct mistakes (Understandable)
-* Content is compatible with current and future user tools (Robust)
+* [Text alternatives for non-text content (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#alternatives)
+* [Content can be presented in different ways (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#adaptable)
+* [Functionality is available from a keyboard (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#keyboard)
+* [Users have enough time to read and use the content (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#time)
+* [Users can easily navigate, find content, and determine where they are (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#navigable)
+* [Content appears and operates in predictable ways (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#predictable)
+* [Users are helped to avoid and correct mistakes (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#tolerant)
+* [Content is compatible with current and future user tools (Robust)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#compatible)
