@@ -4,8 +4,8 @@ See also [WCAG 2 Videos](https://wai-wcag-videos.netlify.app/overview/)
 
 # Content
 
-* [Lee](/w3c/wai-people-use-web/wiki/Persona-development--:-Lee) - Kevin
-* [Alex](/w3c/wai-people-use-web/wiki/Persona-development--:-Alex) - Mark
+* [Lee](/w3c/wai-people-use-web/wiki/Persona-development--:-Lee)
+* [Alex](/w3c/wai-people-use-web/wiki/Persona-development--:-Alex)
 * [Martine](/w3c/wai-people-use-web/wiki/Persona-development--:-Martine)
 * [Ilya](/w3c/wai-people-use-web/wiki/Persona-development--:-Ilya)
 * [Preety](/w3c/wai-people-use-web/wiki/Persona-development--:-Preety)
