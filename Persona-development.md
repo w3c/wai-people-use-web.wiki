@@ -35,7 +35,7 @@ Status may also include some specific notes as to what is currently required.
 |Persona   |Quotes   |Short   |Details   |Scenarios   |Myths   |Needs   |Impact   |Tech   |Resources   |Principles   |
 |---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
 |Lee       |Draft    |Draft   |Draft     |Draft       |Draft   |Draft   |Draft    |Draft  |Draft       |Draft        |
-|Alex      |Draft    |Draft   |Draft     |Draft       |Draft   |Draft   |Draft    |Draft  |Draft       |Draft - need linked |
+|Alex      |Draft    |Draft   |Draft     |Draft       |Draft   |Draft   |Draft    |Draft  |Draft       |Draft        |
 |Martine   |Draft    |Draft   |Draft     |Draft       |Draft   |Draft   |Draft    |Draft  |Draft       |Draft        |
 |Ilya      |Draft    |Draft   |Draft     |Draft       |Draft   |Draft   |Draft    |Draft  |            |Draft        |
 |Preety    |Draft    |Draft   |Draft     |Draft       |Draft   |Draft   |Draft    |       |            |Draft        |
