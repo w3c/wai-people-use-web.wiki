@@ -7,6 +7,10 @@
 
 Lee was born with red-green color blindness, meaning red and green look muddy brownish and are hard to distinguish, especially on the small screen of his mobile phone. Lee does his banking and files his taxes online, plays online games with friends, and does most of his shopping online. Shopping for clothes can be a problem when he is choosing colors and there isn't a description. Having labels on the colors swatches helps. It's also hard sometimes when he is filling out forms, for example, when checking out after buying something or filing his taxes, because the required fields and error messages are often notated with a red outline. He has to pay special attention to identify these. Using another secondary notation like an asterisk for required fields and bold text or an arrow pointing to errors really helps a lot.
 
+## Assistive technologies
+
+On both his computer and mobile phone, Lee uses a red/green color filter to help differentiate colors, as well as a setting that replaces items that rely solely on color with an alternative.  
+
 ## Personal details
 
 Lee enjoys shopping for clothes and spending time with his friends. He plays a lot of online games from football to first person shooters.
