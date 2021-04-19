@@ -49,6 +49,12 @@ Middle school student with attention deficit hyperactivity disorder and dyslexia
 
 ## Technologies or adaptations used
 
+* Screen reader software
+* Text to speech software
+* Spelling and grammar tools
+* Site search
+* Pop-up blockers
+
 ## Related resources
 
 ## Related principles
