@@ -8,7 +8,7 @@ Supermarket assistant with Down syndrome
 
 ## Personal details
 
-Luis was born with Down syndrome and has mild to moderate cognitive delay. He attended public school and while he needed some one-on-one instruction, for the most part he was in a regular classroom. Luis likes mucic and is learning how to edit music clips online. He works as a supermarket assistant and hopes to become a manager someday. He rides the bus to and from work, and has the route map on his phone. He prefers using his phone over the computer because apps generally have fewer options and fewer decisions so he finds it easier to use.
+Luis was born with Down syndrome and has mild to moderate cognitive delay. He attended public school and while he needed some one-on-one instruction, for the most part he was in a regular classroom. Luis likes music and is learning how to edit music clips online. He works as a supermarket assistant and hopes to become a manager someday. He rides the bus to and from work, and has the route map on his phone. He prefers using his phone over the computer because apps generally have fewer options and fewer decisions so he finds it easier to use.
 
 ## Online scenarios
 
