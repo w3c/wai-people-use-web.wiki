@@ -4,7 +4,7 @@
 
 ## Short description
 
-Ilya, who is blind, works as an Accountant for an online marketing firm. As the senior member of her team, she is responsible for staff training and a monthly presentation to management about the firm's finances. In addition to her busy worklife, Ilya enjoys cooking, knitting, and travel. She looks up recipes online and belongs to an online knitting community where she learns new stitches and trades patterns with other members. At work, Ilya sometimes feels tethered to her computer and wishes the firm's intranet was more accessible. Off work, she loves her mobile phone because of the built-in screen reader and other accessiblity options. 
+Ilya, who is blind, works as an Accountant for an marketing firm. As the senior member of her team, she is responsible for staff training and a monthly presentation to management about the firm's finances. In addition to her busy worklife, Ilya enjoys cooking, knitting, and travel. She looks up recipes online and belongs to an online knitting community where she learns new stitches and trades patterns with other members. At work, Ilya sometimes feels tethered to her computer and wishes the firm's intranet was more accessible. Off work, she loves her mobile phone because of the built-in screen reader and other accessiblity options. 
 
 ## Personal details
 
