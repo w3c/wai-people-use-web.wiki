@@ -36,7 +36,7 @@ Status may also include some specific notes as to what is currently required.
 |Alex      |Draft    |Draft   |Draft     |Draft       |Draft   |Draft   |Draft    |Draft  |Draft       |Draft        |
 |Martine   |Draft    |Draft   |Draft     |Draft       |Draft   |Draft   |Draft    |Draft  |Draft       |Draft        |
 |Ilya      |Draft    |Draft   |Draft     |Draft       |Draft   |Draft   |Draft    |Draft  |            |Draft        |
-|Preety    |Draft    |Draft   |Draft     |Draft       |Draft   |Draft   |Draft    |       |            |Draft        |
+|Preety    |Draft    |Draft   |Draft     |Draft       |Draft   |Draft   |Draft    |Draft  |            |Draft        |
 |Yun       |Draft    |Draft   |Draft     |Draft       |Draft   |Draft   |         |Draft  |Draft       |Draft        |
 |Luis      |Draft    |Draft   |Draft     |Draft       |Draft   |Draft   |Draft    |Draft  |            |             |
 
