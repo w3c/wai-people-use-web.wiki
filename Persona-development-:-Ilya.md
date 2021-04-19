@@ -4,7 +4,15 @@
 
 ## Short description
 
-Ilya, who is blind, works as an Accountant for an marketing firm. As the senior member of her team, she is responsible for staff training and a monthly presentation to management about the firm's finances. In addition to her busy worklife, Ilya enjoys cooking, knitting, and travel. She looks up recipes online and belongs to an online knitting community where she learns new stitches and trades patterns with other members. At work, Ilya sometimes feels tethered to her computer and wishes the firm's intranet was more accessible. Off work, she loves her mobile phone because of the built-in screen reader and other accessiblity options. 
+Ilya is blind. She is the chief accountant at an insurance company that uses web-based documents and forms over a corporate intranet. Like many other blind computer users, Ilya does not read Braille.
+
+Ilya's work computer has a screen reader which provides her with information on the state and content of applications on her computer in a speech output form. Because of her job, Ilya spends a lot of time working with spreadsheets, presentations and documents. Her company moved from using desktop applications to everything being stored online. Ilya was concerned that the change would make things worse for her. Complex web applications often don't work well with her screen reader particularly when there are a lot of short-cut keys in the app as they can sometimes be the same as quick keys for her screen reader software. So far everything seems to work well though, and it is the usual problems of colleagues not creating their documents with accessibility in mind. This is particularly bad for presentations as they are often filed with images that colleagues don't include alternative text for. _Talk about keyboard traps?_
+
+Part of Ilya's role is to provide training to employees. Most of this is conducted online as staff are spread out geographically. Ilya and her staff evaluated a number of training tools, such as video conferencing apps, before finding an effective application with accessibility features that meet the needs of a diverse staff with diverse abilities. One of the biggest challenges Ilya faced with these tools was the chat function. Many of the tools wouldn't work with Ilya's screen reader and she would miss messages during meetings.
+
+Outside of work Ilya enjoys cooking, knitting and travel. She uses the web to find recipes and patterns that she can use. She has also found online communities that she can find out new ideas from. Generally these are great although some of them do have a CAPTCHA as part of the login in process. This can make it impossible for her to access these forums without someone to assist her through the login process.
+
+Outside of work Ilya tends to use her mobile phone or tablet much more than a laptop or desktop computer. Both devices have built in screen readers and other tools, like zoom, that can really help her. Using her mobile while travelling is fantastic as she can check location details and find directions. _Downsides? poor maps?_
 
 ## Personal details
 
