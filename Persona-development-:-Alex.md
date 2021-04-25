@@ -4,7 +4,11 @@
 
 ## Short description 
 
-Alex is a data entry clerk working for a high street bank. He has repetitive strain injury and finds it tiring and painful to use a keyboard and mouse for extended periods. He often needs to save his progress and return to it at a later time when he is less tired. If he perseveres and tries to work through the pain, this can result in him having to call in sick for a day or two until he can rest up and recover. Because he is not paid for sick days, this can impact his monthly income.
+Alex has worked as a data entry clerk for a high street bank for the past 10 years. He is known to be a fast and efficient worker, and lately he has noticed some tenderness, stiffness, and tingling in both of his wrists but especially the one he uses to move his mouse. Trying to be proactive, he saw a doctor right away and was diagnosed with a repetitive strain injury. Alex used several sick days while getting diagnosed but had to return to work because he is dependent on the income.
+
+Alex can still do his job but sometimes he finds it tiring and painful when he uses the keyboard and mouse for long periods of time. He has found that using the keyboard to navigate among the various data fields not only alleviates the pain associated with using the mouse but it provides a respite from the constant data entry.
+
+and finds it tiring and painful to use a keyboard and mouse for extended periods. He often needs to save his progress and return to it at a later time when he is less tired. If he perseveres and tries to work through the pain, this can result in him having to call in sick for a day or two until he can rest up and recover. Because he is not paid for sick days, this can impact his monthly income.
 
 ## Personal details
 
