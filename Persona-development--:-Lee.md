@@ -3,9 +3,15 @@
 > I often miss items on sale because it is hard for me to spot the red labels used to show those things.
 > Sometimes filling out forms (or checking out to buy something) is tricky because if I leave something out they show it in red and it's hard for me to see it.
 
+> I have my favorite sites for shopping for clothes because they include labels that identify the color. When I used to go to physical stores, I had to rely on someone else to help me choose the right color.
+
 ## Short description
 
-Lee was born with red-green color blindness, meaning red and green look muddy brownish and are hard to distinguish, especially on the small screen of his mobile phone. Lee does his banking and files his taxes online, plays online games with friends, and does most of his shopping online. Shopping for clothes can be a problem when he is choosing colors and there isn't a description. Having labels on the colors swatches helps. It's also hard sometimes when he is filling out forms, for example, when checking out after buying something or filing his taxes, because the required fields and error messages are often notated with a red outline. He has to pay special attention to identify these. Using another secondary notation like an asterisk for required fields and bold text or an arrow pointing to errors really helps a lot.
+Lee was born with deuteranopia and protanopia, commonly referred to as red/green color blindness. He has difficulty distinguishing among items that are red, green, orange, and brown, all of which appear murky brown.
+
+Lee discovered that shopping for clothes online is actually an advantage over going to physical stores. In addition to just showing pictures of items in the various colors offered, his favorite sites include color labels making coordinating what goes together much easier. Sometimes when checking out though, the required fields and error messages are notated with a red outline and Lee has to pay special attention to identify them. He's noticed lately, however, that a lot of sites are getting better about using a secondary notation like an asterisk for required fields and bold text or an arrow pointing to errors and this really helps a lot. 
+
+Lee follows the stock market and has recently downloaded an app that allows him to follow his stocks and decide what to invest in. While it's great for a quick status check, the trendlines are shown in green if the stock is gaining in value and red if it's losing, and sometimes the trend isn't high or low enough to quickly see if it's going up or down. This is when he has to take more time to read and compare the values time periods.
 
 ## Personal details
 
