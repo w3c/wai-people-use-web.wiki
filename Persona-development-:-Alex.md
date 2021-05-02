@@ -4,11 +4,12 @@
 
 ## Short description 
 
-Alex has worked as a data entry clerk for a high street bank for the past 10 years. He is known to be a fast and efficient worker, and lately he has noticed some tenderness, stiffness, and tingling in both of his wrists but especially the one he uses to move his mouse. Trying to be proactive, he saw a doctor right away and was diagnosed with a repetitive strain injury. Alex used several sick days while getting diagnosed but had to return to work because he is dependent on the income.
+Alex has worked as a data entry clerk for a high street bank for the past 10 years. He is known to be a fast and efficient worker, and lately he has noticed some tenderness, stiffness, and tingling the wrist he uses to move his mouse. Trying to be proactive, he saw a doctor right away and was diagnosed with a repetitive strain injury. Alex used several sick days while getting diagnosed but had to return to work because he is dependent on the income.
 
-Alex can still do his job but sometimes he finds it tiring and painful when he uses the keyboard and mouse for long periods of time. He has found that using the keyboard to navigate among the various data fields not only alleviates the pain associated with using the mouse but it provides a respite from the constant data entry.
+Alex can still do his job but sometimes he finds it tiring and painful when he uses the mouse for long periods of time. He has found that using the keyboard to navigate among the various data fields alleviates the pain associated with using the mouse. When he navigates this way, it's especially important the data fields follow a logical order and that there is a good visual indicator of what field he is on. Otherwise, he can get lost on the page.
 
-and finds it tiring and painful to use a keyboard and mouse for extended periods. He often needs to save his progress and return to it at a later time when he is less tired. If he perseveres and tries to work through the pain, this can result in him having to call in sick for a day or two until he can rest up and recover. Because he is not paid for sick days, this can impact his monthly income.
+Outside of work, Alex finds his mobile device easier to use than the computer because there is limited navigation, no point device, and because it is hand-held, he can usually find a comfortable position. He wishes his employer would create a mobile-friendly/responsive site that he could use for his job.
+
 
 ## Personal details
 
