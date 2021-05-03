@@ -2,13 +2,41 @@
 
 > I love to do my shopping. It is good to go into my shop but there are too many choices. Using my phone means I only see what I like.
 
-## Short description
-
-Supermarket assistant with Down syndrome
-
-## Personal details
+## Description
 
 Luis was born with Down syndrome and has mild to moderate cognitive delay. He attended public school and while he needed some one-on-one instruction, for the most part he was in a regular classroom. Luis likes music and is learning how to edit music clips online. He works as a supermarket assistant and hopes to become a manager someday. He rides the bus to and from work, and has the route map on his phone. He prefers using his phone over the computer because apps generally have fewer options and fewer decisions so he finds it easier to use.
+
+## Technologies or adaptations used
+
+* [Easy-to-read text (Presentation)](https://www.w3.org/WAI/people-use-web/tools-techniques/#presentation)
+* [Pop-up and animations blockers (Presentation)](https://www.w3.org/WAI/people-use-web/tools-techniques/#presentation)
+* [Progressive disclosure (Presentation)](https://www.w3.org/WAI/people-use-web/tools-techniques/#presentation)
+* [Reading assistants (Presentation)](https://www.w3.org/WAI/people-use-web/tools-techniques/#presentation)
+* [Reduced interface (Presentation)](https://www.w3.org/WAI/people-use-web/tools-techniques/#presentation)
+* [Accelerators (Input)](https://www.w3.org/WAI/people-use-web/tools-techniques/#input)
+* [Spelling and grammar tools (Input)](https://www.w3.org/WAI/people-use-web/tools-techniques/#input)
+* [Consistency and predictability (Interaction)](https://www.w3.org/WAI/people-use-web/tools-techniques/#interaction)
+* [Descriptive titles, headings, and labels (Interaction)](https://www.w3.org/WAI/people-use-web/tools-techniques/#interaction)
+* [Helpful error and success messages (Interaction)](https://www.w3.org/WAI/people-use-web/tools-techniques/#interaction)
+* [Multiple navigation mechanisms (Interaction)](https://www.w3.org/WAI/people-use-web/tools-techniques/#interaction)
+
+## Barrier examples
+
+## Related resources
+
+## Related principles
+
+* [Content can be presented in different ways (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#adaptable)
+* [Users have enough time to read and use the content (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#time)
+* [Users can easily navigate, find content, and determine where they are (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#navigable)
+* [Content is readable and understandable (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#readable)
+* [Content appears and operates in predictable ways (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#predictable)
+* [Users are helped to avoid and correct mistakes (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#tolerant)
+* [Content is compatible with current and future user tools (Robust)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#compatible)
+
+***
+
+# Working materials
 
 ## Online scenarios
 
@@ -42,12 +70,3 @@ Luis was born with Down syndrome and has mild to moderate cognitive delay. He at
 ## Impact of barriers
 
 * Gets confused and frustrated if he can't complete a task
-
-## Technologies or adaptations used
-
-* Type-ahead
-* Spell check
-
-## Related resources
-
-## Related principles
