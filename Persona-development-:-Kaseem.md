@@ -1,16 +1,27 @@
 ## Quote ideas
 
-"I love watching videos and when they have captions that I can make large, I can follow the dialogue."
+> I love watching videos and when they have captions that I can make large, I can follow the dialogue.
 
-## Short description
+## Description
 
 Kaseem is a teenager who is deaf and recently became legally blind too, which means she can see only small portions of a screen and read text when it is significantly enlarged.
 
-## Personal details
+## Technologies or adaptations used
 
-* In high school
+* [Braille (Perception)](https://www.w3.org/WAI/people-use-web/tools-techniques/#perception)
+* [Refreshable Braille display (Perception)](https://www.w3.org/WAI/people-use-web/tools-techniques/#perception)
+* [Screen reader (Perception)](https://www.w3.org/WAI/people-use-web/tools-techniques/#perception)
+* [Text-to-speech (Perception)](https://www.w3.org/WAI/people-use-web/tools-techniques/#perception)
+* [Transcripts (Perception)](https://www.w3.org/WAI/people-use-web/tools-techniques/#perception)
+* [Customized fonts and colors (Presentation)](https://www.w3.org/WAI/people-use-web/tools-techniques/#presentation)
+* [Screen magnification (Presentation)](https://www.w3.org/WAI/people-use-web/tools-techniques/#presentation)
+* [Screen magnifier (Presentation)](https://www.w3.org/WAI/people-use-web/tools-techniques/#presentation)
+* [Descriptive titles, headings, and labels (Interaction)](https://www.w3.org/WAI/people-use-web/tools-techniques/#interaction)
+* [Helpful error and success messages (Interaction)](https://www.w3.org/WAI/people-use-web/tools-techniques/#interaction)
+* [Keyboard navigation (Interaction)](https://www.w3.org/WAI/people-use-web/tools-techniques/#interaction)
+* [Skip links (Interaction)](https://www.w3.org/WAI/people-use-web/tools-techniques/#interaction)
 
-## Online scenarios
+## Barrier examples
 
 **Problem:** Some shopping sites I visit have completely different styles for different sections. It takes me a while to work out where everything is in each section which is really frustrating.
 
@@ -32,7 +43,26 @@ Kaseem is a teenager who is deaf and recently became legally blind too, which me
 
 **Works well:** When I press the 'Add new address' button, I am taken to the form fields that have just been added above the button.
 
-**Problem:** 
+## Related resources
+
+## Related principles
+
+* [Text alternatives for non-text content (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#alternatives)
+* [Alternatives for audio and video content (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#captions)
+* [Content can be presented in different ways (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#adaptable)
+* [Content is easier to see and hear (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#distinguishable)
+* [Users have enough time to read and use the content (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#time)
+* [Users can easily navigate, find content, and determine where they are (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#navigable)
+* [Content appears and operates in predictable ways (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#predictable)
+* [Content is compatible with current and future user tools (Robust)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#compatible)
+
+***
+
+# Working materials
+
+## Personal details
+
+* In high school
 
 ## What myth or stereotype does this persona address?
 
@@ -61,22 +91,3 @@ Kaseem is a teenager who is deaf and recently became legally blind too, which me
 * Focus visible
 
 ## Impact of barriers
-
-## Technologies or adaptations used
-
-* Captions
-* Transcripts
-* Mobile - Speak Selection, Bold Text, Larger Text, Increase Contrast, Color Invert
-
-## Related resources
-
-## Related principles
-
-* [Text alternatives for non-text content (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#alternatives)
-* [Alternatives for audio and video content (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#captions)
-* [Content can be presented in different ways (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#adaptable)
-* [Content is easier to see and hear (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#distinguishable)
-* [Users have enough time to read and use the content (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#time)
-* [Users can easily navigate, find content, and determine where they are (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#navigable)
-* [Content appears and operates in predictable ways (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#predictable)
-* [Content is compatible with current and future user tools (Robust)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#compatible)
