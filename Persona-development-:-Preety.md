@@ -2,9 +2,42 @@
 
 > The screen reader helps me focus on what I am reading. I don't use it all the time but for long text it is super helpful
 
-## Short description
+## Description
 
 Middle school student with attention deficit hyperactivity disorder and dyslexia
+
+## Technologies or adaptations used
+
+* [Captions (Perception)](https://www.w3.org/WAI/people-use-web/tools-techniques/#perception)
+* [Screen reader (Perception)](https://www.w3.org/WAI/people-use-web/tools-techniques/#perception)
+* [Text-to-speech (Perception)](https://www.w3.org/WAI/people-use-web/tools-techniques/#perception)
+* [Pop-up and animations blockers (Presentation)](https://www.w3.org/WAI/people-use-web/tools-techniques/#presentation)
+* [Reading assistants (Presentation)](https://www.w3.org/WAI/people-use-web/tools-techniques/#presentation)
+* [Spelling and grammar tools (input)](https://www.w3.org/WAI/people-use-web/tools-techniques/#input)
+* [Consistency and predictability (Interaction)](https://www.w3.org/WAI/people-use-web/tools-techniques/#interaction)
+* [Helpful error and success messages (Interaction)](https://www.w3.org/WAI/people-use-web/tools-techniques/#interaction)
+* [Keyword search (Interaction)](https://www.w3.org/WAI/people-use-web/tools-techniques/#interaction)
+* [Multiple navigation mechanisms (Interaction)](https://www.w3.org/WAI/people-use-web/tools-techniques/#interaction)
+
+## Barrier examples
+
+## Related resources
+
+## Related principles
+
+* [Text alternatives for non-text content (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#alternatives)
+* [Content can be presented in different ways (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#adaptable)
+* [Users have enough time to read and use the content (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#time)
+* [Users can easily navigate, find content, and determine where they are (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#navigable)
+* [Content is readable and understandable (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#readable)
+* [Content appears and operates in predictable ways (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#predictable)
+* [Users are helped to avoid and correct mistakes (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#tolerant)
+* [Content is compatible with current and future user tools (Robust)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#compatible)
+
+
+***
+
+# Working materials
 
 ## Personal details
 
@@ -46,24 +79,3 @@ Middle school student with attention deficit hyperactivity disorder and dyslexia
 * Frustration
 * Anxiety at doing the wrong thing, particularly with financial interactions
 * Unable to complete forms
-
-## Technologies or adaptations used
-
-* Screen reader software
-* Text to speech software
-* Spelling and grammar tools
-* Site search
-* Pop-up blockers
-
-## Related resources
-
-## Related principles
-
-* [Text alternatives for non-text content (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#alternatives)
-* [Content can be presented in different ways (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#adaptable)
-* [Users have enough time to read and use the content (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#time)
-* [Users can easily navigate, find content, and determine where they are (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#navigable)
-* [Content is readable and understandable (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#readable)
-* [Content appears and operates in predictable ways (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#predictable)
-* [Users are helped to avoid and correct mistakes (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#tolerant)
-* [Content is compatible with current and future user tools (Robust)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#compatible)
