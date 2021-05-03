@@ -2,7 +2,7 @@
 
 > I love all this new technology. It is great to be see my grandchildren. It takes me a bit to find all the controls and sometimes they are a bit of the small side, but I get there in the end
 
-## Short description
+## Description
 
 Yun had a long and successful career as an architect. He delayed retirement until he was in his 70's because work challenged him and as the senior architect in his firm, he was often sought after to mentor the new hires and guest lecture at local universities. Yun always wore glasses but over time, the demands of the close-up work necessary to render architectural drawings strained his eyes to the point that he could only work a couple of hours at a time. The final straw was when he developed a mild hand tremor and found it difficult to maintain the precision required in his line of work.
 
@@ -13,6 +13,47 @@ Like many older people, Yun has difficulty reading small text. He stopped buying
 For all of the benefits of using the computer to read the news and stay active in his field, Yun finds CAPTCHAs particularly difficult. These are common when he is signing up to new websites. If the CAPTCHA uses distorted text, he has trouble making it out and if it requires him to select certain images, the pictures are usually not clearly rendered. He's tried using the sound CAPTCHAs but finds them even more difficult even though he has no hearing loss. Yun prefers sites that send him a code that he needs to enter.
 
 What more...shopping, social media??? Scenario to address his short term memory loss??
+
+## Technologies or adaptations used
+
+* [Screen magnification (Presentation)](https://www.w3.org/WAI/people-use-web/tools-techniques/#presentation)
+* [Alternative keyboard and mouse (Input)](https://www.w3.org/WAI/people-use-web/tools-techniques/#input)
+* [Keyboard and mouse filters (Input)](https://www.w3.org/WAI/people-use-web/tools-techniques/#input)
+* [Mouse customization (Input)](https://www.w3.org/WAI/people-use-web/tools-techniques/#input)
+* [Bookmarks and history (Interaction)](https://www.w3.org/WAI/people-use-web/tools-techniques/#interaction)
+* [Consistency and predictability (Interaction)](https://www.w3.org/WAI/people-use-web/tools-techniques/#interaction)
+* [Descriptive titles, headings, and labels (Interaction)](https://www.w3.org/WAI/people-use-web/tools-techniques/#interaction)
+* [Helpful error and success messages (Interaction)](https://www.w3.org/WAI/people-use-web/tools-techniques/#interaction)
+
+## Barrier examples
+
+**Problem**: When I login to my online banking I need to complete a CAPTCHA but I can't really read it well.
+
+**Works well**: My banking login sends me a text to with a code to confirm it is me.
+
+**Problem**: When I resize a website using my browser some of the text disappears or is cut short and sometimes I have to scroll across the screen as well as down.
+
+**Works well**: When I resize a website using my browser the text is all still available and is presented in a longer thinner column that doesn't need to be scrolled sideways.
+
+## Related resources
+
+* Making Content Usable for People with Cognitive and Learning Disabilities: [Gopal: A Retired Lawyer with Dementia](https://raw.githack.com/w3c/coga/consistency_checks/content-usable/index.html#gopal-a-retired-lawyer-with-dementia)
+
+## Related principles
+
+* [Text alternatives for non-text content (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#alternatives)
+* [Content can be presented in different ways (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#adaptable)
+* [Content is easier to see and hear (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#distinguishable)
+* [Users have enough time to read and use the content (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#time)
+* [Users can easily navigate, find content, and determine where they are (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#navigable)
+* [Content is readable and understandable (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#readable)
+* [Content appears and operates in predictable ways (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#predictable)
+* [Users are helped to avoid and correct mistakes (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#tolerant)
+* [Content is compatible with current and future user tools (Robust)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#compatible)
+
+***
+
+# Working materials
 
 
 ## Personal details
@@ -38,14 +79,6 @@ He has also been slowly drawn into different social media platforms that his chi
 * Accessing ebooks through library
 * Dealing with official forms online
 
-**Problem**: When I login to my online banking I need to complete a CAPTCHA but I can't really read it well.
-
-**Works well**: My banking login sends me a text to with a code to confirm it is me.
-
-**Problem**: When I resize a website using my browser some of the text disappears or is cut short and sometimes I have to scroll across the screen as well as down.
-
-**Works well**: When I resize a website using my browser the text is all still available and is presented in a longer thinner column that doesn't need to be scrolled sideways.
-
 ## What myth or stereotype does this persona address?
 
 * Old people don't/can't/won't use digital technology
@@ -65,32 +98,3 @@ He has also been slowly drawn into different social media platforms that his chi
 * No image based CAPTCHA
 * Space between controls (currently not included)
 * Well positioned labels (currently not included)
-
-## Impact of barriers
-
-## Technologies or adaptations used
-
-* [Screen magnification (Presentation)](https://www.w3.org/WAI/people-use-web/tools-techniques/#presentation)
-* [Alternative keyboard and mouse (Input)](https://www.w3.org/WAI/people-use-web/tools-techniques/#input)
-* [Keyboard and mouse filters (Input)](https://www.w3.org/WAI/people-use-web/tools-techniques/#input)
-* [Mouse customization (Input)](https://www.w3.org/WAI/people-use-web/tools-techniques/#input)
-* [Bookmarks and history (Interaction)](https://www.w3.org/WAI/people-use-web/tools-techniques/#interaction)
-* [Consistency and predictability (Interaction)](https://www.w3.org/WAI/people-use-web/tools-techniques/#interaction)
-* [Descriptive titles, headings, and labels (Interaction)](https://www.w3.org/WAI/people-use-web/tools-techniques/#interaction)
-* [Helpful error and success messages (Interaction)](https://www.w3.org/WAI/people-use-web/tools-techniques/#interaction)
-
-## Related resources
-
-* Making Content Usable for People with Cognitive and Learning Disabilities: [Gopal: A Retired Lawyer with Dementia](https://raw.githack.com/w3c/coga/consistency_checks/content-usable/index.html#gopal-a-retired-lawyer-with-dementia)
-
-## Related principles
-
-* [Text alternatives for non-text content (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#alternatives)
-* [Content can be presented in different ways (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#adaptable)
-* [Content is easier to see and hear (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#distinguishable)
-* [Users have enough time to read and use the content (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#time)
-* [Users can easily navigate, find content, and determine where they are (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#navigable)
-* [Content is readable and understandable (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#readable)
-* [Content appears and operates in predictable ways (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#predictable)
-* [Users are helped to avoid and correct mistakes (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#tolerant)
-* [Content is compatible with current and future user tools (Robust)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#compatible)
