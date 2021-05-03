@@ -1,6 +1,18 @@
 ## Quote ideas
 
-## Short description
+## Description
+
+## Technologies or adaptations used
+
+## Barrier examples
+
+## Related resources
+
+## Related principles
+
+***
+
+# Working materials
 
 ## Personal details
 
@@ -11,9 +23,3 @@
 ## Needs or barriers to be included
 
 ## Impact of barriers
-
-## Technologies or adaptations used
-
-## Related resources
-
-## Related principles
