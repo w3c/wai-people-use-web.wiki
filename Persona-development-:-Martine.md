@@ -2,11 +2,35 @@
 
 > Most people don't realise that sign language is a completely different language. I can read text but it is hard as I am always translating from my native language.
 
-## Short description
+## Description
 
 * Highlights broader benefits of captions and transcripts - possibly, but it might be better to stick to the individual
 * Deaf since birth
 * Learned sign language as a young child, also reads lips
+
+## Technologies or adaptations used
+
+* [Captions (Perception)](https://www.w3.org/WAI/people-use-web/tools-techniques/#perception)
+* [Transcripts (Perception)](https://www.w3.org/WAI/people-use-web/tools-techniques/#perception)
+* [Sign language (Presentation)](https://www.w3.org/WAI/people-use-web/tools-techniques/#presentation)
+
+## Barrier examples
+
+## Related resources
+
+* Perspective video: [Video Captions](https://www.w3.org/WAI/perspective-videos/captions/)
+
+## Related principles
+
+* [Text alternatives for non-text content (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#alternatives)
+* [Captions and other alternatives for multimedia (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#captions)
+* [Content is easier to see and hear (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#distinguishable)
+* [Content is readable and understandable (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#readable)
+* [Success Criteria relating to “captions”](https://www.w3.org/WAI/WCAG21/quickref/?tags=captions)
+
+***
+
+# Working materials
 
 ## Personal details
 
@@ -49,20 +73,3 @@
 * Long texts can be tiring
 * Complicated or unusual words may not translate to sign language that well
 * Would a young version of Martine have more difficulty with language - less time learning second language?
-
-## Technologies or adaptations used
-
-* (Auto) captions
-* Transcripts
-
-## Related resources
-
-* Perspective video: [Video Captions](https://www.w3.org/WAI/perspective-videos/captions/)
-
-## Related principles
-
-* [Text alternatives for non-text content (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#alternatives)
-* [Captions and other alternatives for multimedia (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#captions)
-* [Content is easier to see and hear (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#distinguishable)
-* [Content is readable and understandable (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#readable)
-* [Success Criteria relating to “captions”](https://www.w3.org/WAI/WCAG21/quickref/?tags=captions)
