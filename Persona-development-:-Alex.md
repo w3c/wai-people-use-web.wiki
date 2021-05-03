@@ -2,7 +2,7 @@
 
 > It's not like I can't use a keyboard or mouse, I just can't use it for long periods and really like to keep my use to a minimum. I don't want my condition to get worse.
 
-## Short description 
+## Description 
 
 Alex has worked as a data entry clerk for a high street bank for the past 10 years. He is known to be a fast and efficient worker, and lately he has noticed some tenderness, stiffness, and tingling the wrist he uses to move his mouse. Trying to be proactive, he saw a doctor right away and was diagnosed with a repetitive strain injury. Alex used several sick days while getting diagnosed but had to return to work because he is dependent on the income.
 
@@ -10,6 +10,35 @@ Alex can still do his job but sometimes he finds it tiring and painful when he u
 
 Outside of work, Alex finds his mobile device easier to use than the computer because there is limited navigation, no point device, and because it is hand-held, he can usually find a comfortable position. He wishes his employer would create a mobile-friendly/responsive site that he could use for his job.
 
+## Technologies or adaptations used
+
+* [Accelerators (Input)](https://www.w3.org/WAI/people-use-web/tools-techniques/#input)
+* [Alternative keyboard and mouse (Input)](https://www.w3.org/WAI/people-use-web/tools-techniques/#input)
+* [Speech recognition (Input)](https://www.w3.org/WAI/people-use-web/tools-techniques/#input)
+* [Word prediction (Input)](https://www.w3.org/WAI/people-use-web/tools-techniques/#input)
+* [Keyboard navigation (Interaction)](https://www.w3.org/WAI/people-use-web/tools-techniques/#interaction)
+* [Skip links (Interation)](https://www.w3.org/WAI/people-use-web/tools-techniques/#interaction)
+
+## Barrier examples
+
+## Related resources
+
+* Perspective video: [Voice Recognition](https://www.w3.org/WAI/perspective-videos/voice/)
+
+## Related principles
+
+* [Text alternatives for non-text content (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#alternatives)
+* [Content can be presented in different ways (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#adaptable)
+* [Functionality is available from a keyboard (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#keyboard)
+* [Users have enough time to read and use the content (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#time)
+* [Users can easily navigate, find content, and determine where they are (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#navigable)
+* [Content appears and operates in predictable ways (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#predictable)
+* [Users are helped to avoid and correct mistakes (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#tolerant)
+* [Content is compatible with current and future user tools (Robust)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#compatible)
+
+***
+
+# Working materials
 
 ## Personal details
 
@@ -52,27 +81,3 @@ Outside of work, Alex finds his mobile device easier to use than the computer be
 * Takes a long time to get through all content, especially if the link he needs is at the bottom
 * Loses work
 * Link he wants is at the top, on the right but he has to navigate through the entire page to get to it because of where the link is in the tab order.
-
-## Technologies or adaptations used
-
-* [Accelerators (Input)](https://www.w3.org/WAI/people-use-web/tools-techniques/#input)
-* [Alternative keyboard and mouse (Input)](https://www.w3.org/WAI/people-use-web/tools-techniques/#input)
-* [Speech recognition (Input)](https://www.w3.org/WAI/people-use-web/tools-techniques/#input)
-* [Word prediction (Input)](https://www.w3.org/WAI/people-use-web/tools-techniques/#input)
-* [Keyboard navigation (Interaction)](https://www.w3.org/WAI/people-use-web/tools-techniques/#interaction)
-* [Skip links (Interation)](https://www.w3.org/WAI/people-use-web/tools-techniques/#interaction)
-
-## Related resources
-
-* Perspective video: [Voice Recognition](https://www.w3.org/WAI/perspective-videos/voice/)
-
-## Related principles
-
-* [Text alternatives for non-text content (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#alternatives)
-* [Content can be presented in different ways (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#adaptable)
-* [Functionality is available from a keyboard (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#keyboard)
-* [Users have enough time to read and use the content (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#time)
-* [Users can easily navigate, find content, and determine where they are (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#navigable)
-* [Content appears and operates in predictable ways (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#predictable)
-* [Users are helped to avoid and correct mistakes (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#tolerant)
-* [Content is compatible with current and future user tools (Robust)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#compatible)
