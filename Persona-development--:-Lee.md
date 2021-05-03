@@ -25,7 +25,7 @@ There are several accessibility settings on both his computer and mobile that Le
 * Zoom
 * Color filters
 
-## Example barriers
+## Barrier examples
 
 **Problem:** When I select a color choice there is nothing to help me differentiate between the colors.
 
