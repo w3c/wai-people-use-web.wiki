@@ -14,6 +14,40 @@ Outside of work Ilya enjoys cooking, knitting and travel. She uses the web to fi
 
 Outside of work Ilya tends to use her mobile phone or tablet much more than a laptop or desktop computer. Both devices have built in screen readers and other tools, like zoom, that can really help her. Using her mobile while travelling is fantastic as she can check location details and find directions. _Downsides? poor maps?_
 
+## Technologies or adaptations used
+
+* [Screen reader (Perception)](https://www.w3.org/WAI/people-use-web/tools-techniques/#perception)
+* [Text-to-speech (Perception)](https://www.w3.org/WAI/people-use-web/tools-techniques/#perception)
+* [Transcripts (Perception)](https://www.w3.org/WAI/people-use-web/tools-techniques/#perception)
+* [Consistency and predictability (Interaction)](https://www.w3.org/WAI/people-use-web/tools-techniques/#interaction)
+* [Descriptive titles, headings, and labels (Interaction)](https://www.w3.org/WAI/people-use-web/tools-techniques/#interaction)
+* [Helpful error and success messages (Interaction)](https://www.w3.org/WAI/people-use-web/tools-techniques/#interaction)
+* [Keyboard navigation (Interaction)](https://www.w3.org/WAI/people-use-web/tools-techniques/#interaction)
+* [Skip links (Interaction)](https://www.w3.org/WAI/people-use-web/tools-techniques/#interaction)
+
+## Barrier examples
+
+## Related resources
+
+* Perspective video: []()
+
+## Related principles
+
+* [Text alternatives for non-text content (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#alternatives)
+* [Captions and other alternatives for multimedia (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#captions)
+* [Content can be presented in different ways (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#adaptable)
+* [Content is easier to see and hear (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#distinguishable)
+* [Functionality is available from a keyboard (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#keyboard)
+* [Users can easily navigate, find content, and determine where they are (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#navigable)
+* [Content is readable and understandable (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#readable)
+* [Content appears and operates in predictable ways (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#predictable)
+* [Content is compatible with current and future user tools (Robust)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#compatible)
+* [Success Criteria relating to “captions”](https://www.w3.org/WAI/WCAG21/quickref/?tags=captions)
+
+***
+
+# Working materials
+
 ## Personal details
 
 * Senior accountant
@@ -63,29 +97,3 @@ Outside of work Ilya tends to use her mobile phone or tablet much more than a la
 * Missing things in meetings
 * Takes longer to use work systems - frustration, irritation
 * Tries hard to avoid being a burden to colleagues
-
-## Technologies or adaptations used
-
-* Screen reader
-* Screen magnifier
-* Braille display
-* Mobile screen reader
-* Mobile voice assistant - Spoken content, Siri, Alexa
-* Mobile braille
-
-## Related resources
-
-* Perspective video: []()
-
-## Related principles
-
-* [Text alternatives for non-text content (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#alternatives)
-* [Captions and other alternatives for multimedia (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#captions)
-* [Content can be presented in different ways (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#adaptable)
-* [Content is easier to see and hear (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#distinguishable)
-* [Functionality is available from a keyboard (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#keyboard)
-* [Users can easily navigate, find content, and determine where they are (Operable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#navigable)
-* [Content is readable and understandable (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#readable)
-* [Content appears and operates in predictable ways (Understandable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#predictable)
-* [Content is compatible with current and future user tools (Robust)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#compatible)
-* [Success Criteria relating to “captions”](https://www.w3.org/WAI/WCAG21/quickref/?tags=captions)
