@@ -15,7 +15,7 @@ Lee discovered that shopping for clothes online is actually an advantage over go
 >
 > **KW: I am not sure about this. The technical aspect is ok but I think the stock market following isn't that common a thing. While I know I am not a football person, it is fairly common around the world :)**
 
-Lee plays in a fantasy football league with his friends. Sometimes there can be problems with the strip colors when he selecting players. THe app he uses is really good because it uses the club badge as well as the strip.
+Lee plays in a various fantasy football leagues with his friends and workmates. Sometimes there can be problems with the way these sites use color to differentiate between teams, player positions and whether or not players are selected for his team. As a result, he tends to prefer certain Fantasy Football apps over others which means he has to try and convince friends to play using the same app.
 
 ## Technologies or adaptations used
 
