@@ -1,8 +1,11 @@
 ## Quote ideas
 
-> Most people don't realise that sign language is a completely different language. I can read text but it is hard as I am always translating from my native language.
+> Most people don't realise that sign language is a completely different language. I can read text but it is hard as I am always translating from my native language. While she can hear some sounds, she does not hear enough to understand speech.
+
+The university where she studies provides sign language interpreters and Communication Access Realtime Translation (CART) however this is aimed mainly at students attending lectures in person.
 
 ## Description
+Martin is 62 years old and is a mature student, taking online courses.
 
 * Highlights broader benefits of captions and transcripts - possibly, but it might be better to stick to the individual
 * Deaf since birth
