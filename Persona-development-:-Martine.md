@@ -2,10 +2,14 @@
 
 > Most people don't realise that sign language is a completely different language. I can read text but it is hard as I am always translating from my native language. While she can hear some sounds, she does not hear enough to understand speech.
 
-The university where she studies provides sign language interpreters and Communication Access Realtime Translation (CART) however this is aimed mainly at students attending lectures in person.
+The university where Martine studies provides sign language interpreters and Communication Access Realtime Translation (CART) however this captioning is not always present on video and other media content.
+
+The university is now working to caption all content across their curriculum, however it is a lengthy process. As more and more content is captioned, Martine is finding it easier to complete her studies remotely.
+
+Martine spends a lot of her free time watching streamed content on video streaming services. The improvement in captioning on these services in recent years has meant she is able to watch more programmes than she was before. She can have difficulty when captions aren't clearly color coded to show who is speaking.
 
 ## Description
-Martin is 62 years old and is a mature student, taking online courses.
+Martine is 62 years old and is a mature student, taking online courses.
 
 * Highlights broader benefits of captions and transcripts - possibly, but it might be better to stick to the individual
 * Deaf since birth
