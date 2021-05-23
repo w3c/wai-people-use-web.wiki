@@ -4,7 +4,9 @@
 
 ## Description
 
-Luis was born with Down syndrome and has mild to moderate cognitive delay. He attended public school and while he needed some one-on-one instruction, for the most part he was in a regular classroom. Luis likes music and is learning how to edit music clips online. He works as a supermarket assistant and hopes to become a manager someday. He rides the bus to and from work, and has the route map on his phone. He prefers using his phone over the computer because apps generally have fewer options and fewer decisions so he finds it easier to use.
+Luis was born with Down syndrome and has mild to moderate cognitive delay. He attended public school and while he needed some one-on-one instruction, for the most part he was in a regular classroom. While in school, his teachers partially attributed Luis' good grades to being able to use a computer to look up information online to supplement their instruction. The websites that were the most useful used language that was easy for Luis to understand, as well as familiar icons, consistent layout with good headings, focus indicators, and links, and navigation that let him know where he was and how to return to his starting point when he got lost. 
+
+Luis now works as a supermarket assistant and hopes to become a manager someday. He rides the bus to and from work, and has the route map on his phone. He prefers using his phone over the computer because apps generally have fewer options and fewer decisions so he finds it easier to use.
 
 ## Technologies or adaptations used
 
