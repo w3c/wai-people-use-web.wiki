@@ -11,10 +11,6 @@ Lee was born with deuteranopia and protanopia, commonly referred to as red/green
 
 Lee discovered that shopping for clothes online is actually an advantage over going to physical stores. In addition to just showing pictures of items in the various colors offered, his favorite sites include color labels making coordinating what goes together much easier. Sometimes when checking out though, the required fields and error messages are notated with a red outline and Lee has to pay special attention to identify them. He's noticed lately, however, that a lot of sites are getting better about using a secondary notation like an asterisk for required fields and bold text or an arrow pointing to errors and this really helps a lot. 
 
-> Lee follows the stock market and recently downloaded an app that allows him to follow his favorite stocks in order to decide what to invest in. While it's great for a quick status check, the trendlines are shown in green if the stock is gaining in value and red if it's losing, and sometimes the trend isn't on a trajectory that he can quickly tell if the stock is going up or down. This is when he has to take more time to read and compare the values over various time periods. Lee often thinks that a simple + or - close to the trendline would give him the at-a-glance information he's looking for.
->
-> **KW: I am not sure about this. The technical aspect is ok but I think the stock market following isn't that common a thing. While I know I am not a football person, it is fairly common around the world :)**
-
 Lee plays in a various fantasy football leagues with his friends and workmates. Sometimes there can be problems with the way these sites use color to differentiate between teams, player positions and whether or not players are selected for his team. As a result, he tends to prefer certain Fantasy Football apps over others which means he has to try and convince friends to play using the same app.
 
 ## Technologies or adaptations used
