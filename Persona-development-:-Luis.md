@@ -4,11 +4,13 @@
 
 ## Description
 
-Luis was born with Down syndrome and has mild to moderate cognitive delay. He attended public school and while he needed some one-on-one instruction, for the most part he was in a regular classroom. While in school, his teachers partially attributed Luis' good grades to being able to use a computer to look up information online to supplement their instruction. The websites that were the most useful used language that was easy for Luis to understand, as well as familiar icons, consistent layout with good headings, obvious focus indicators and links, and navigation that let him know where he was and how to return to his starting point when he got lost. 
+Luis was born with Down syndrome and has mild to moderate cognitive delay. Due to his distinct facial appearance and difficulties with speech, many people underestimate his intelligence and capabilities. Even though he has difficulty expressing himself, Luis understands a great deal. He learned basic computer skills in vocational school and since then, he has taught himself how to use websites to order groceries and maintain his bank account, among other things. Now he would like a job as a [research assistant]. (I'D LIKE A PROFESSION THAT UTILIZES WEBSITES SO WE CAN USE ALL THOSE GREAT WCAG PRINCIPLES)
 
-Luis now works as a supermarket assistant and hopes to become a manager someday. He is very dedicated and uses his mobile phone to keep track of his scheduletuy He still uses his computer but prefers to use his phone because apps generally have fewer options and fewer decisions so he finds it easier to use.
+When looking things up on the web, Luis likes sites that have a consistent "feel" when going from section to section (or page to page). This means the overall layout maintains a similar theme and the placement of the navigation doesn't change. Especially confusing is when he clicks on a link and ends up in a PDF file, or worse, on a different website. Luis knows that once he gets into a job, he will learn the jargon but getting started might be difficult. This is why "plain language" is important. If something can be said using simpler terminology or shorter sentences, that is a plus. Also, acronyms and abbeviations really slow him down because he has to spend time trying to figure them out or going to look them up.
 
-He rides the bus to and from work, and has the route map on his phone. He prefers using his phone over the computer because apps generally have fewer options and fewer decisions so he finds it easier to use.
+Other things that Luis finds helpful are good headings on pages so he can digest information in smaller chunks and easily find sections he needs to go back to, kind of like an outline of the page. And when navigating a page, having good focus and link indicators helps where he is and what he can click on.
+
+While his dream job will require him to use the web, Luis loves his mobile phone, especially for shopping. He finds that apps generally have fewer options and fewer decisions so it is easier to use.
 
 ## Technologies or adaptations used
 
