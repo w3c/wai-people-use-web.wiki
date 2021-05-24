@@ -10,7 +10,7 @@ When looking things up on the web, Luis likes sites that have a consistent "feel
 
 Other things that Luis finds helpful are good headings on pages so he can digest information in smaller chunks and easily find sections he needs to go back to, kind of like an outline of the page. And when navigating a page, having good focus and link indicators helps him know where he is and what he can click on.
 
-While his dream job will require him to use the web, Luis loves his mobile phone, especially for shopping. He finds that apps generally have fewer options and fewer decisions so it is easier to use.
+While his dream job will require him to use the web, Luis loves his mobile phone, especially for shopping. He finds that apps generally have fewer options and fewer decisions so it is easier to use. NEED MORE HERE
 
 ## Technologies or adaptations used
 
