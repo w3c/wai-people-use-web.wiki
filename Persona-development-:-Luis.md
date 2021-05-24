@@ -8,7 +8,7 @@ Luis was born with Down syndrome and has mild to moderate cognitive delay. Due t
 
 When looking things up on the web, Luis likes sites that have a consistent "feel" when going from section to section (or page to page). This means the overall layout maintains a similar theme and the placement of the navigation doesn't change. Especially confusing is when he clicks on a link and ends up in a PDF file, or worse, on a different website. Luis knows that once he gets into a job, he will learn the jargon but getting started might be difficult. This is why "plain language" is important. If something can be said using simpler terminology or shorter sentences, that is a plus. Also, acronyms and abbeviations really slow him down because he has to spend time trying to figure them out or going to look them up.
 
-Other things that Luis finds helpful are good headings on pages so he can digest information in smaller chunks and easily find sections he needs to go back to, kind of like an outline of the page. And when navigating a page, having good focus and link indicators helps where he is and what he can click on.
+Other things that Luis finds helpful are good headings on pages so he can digest information in smaller chunks and easily find sections he needs to go back to, kind of like an outline of the page. And when navigating a page, having good focus and link indicators helps him know where he is and what he can click on.
 
 While his dream job will require him to use the web, Luis loves his mobile phone, especially for shopping. He finds that apps generally have fewer options and fewer decisions so it is easier to use.
 
