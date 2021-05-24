@@ -9,6 +9,8 @@ The university is now working to caption all content across their curriculum, ho
 
 Martine spends a lot of her free time watching streamed content on video streaming services. The improvement in captioning on these services in recent years has meant she is able to watch more programmes than she was before. She can have difficulty when captions aren't clearly color coded to show who is speaking.
 
+[STRUCTURE OF CONTENT, HEADINGS, PLAIN LANGUAGE, LAYOUT ETC][AUTO-CAPTIONING]
+
 
 ## Technologies or adaptations used
 
