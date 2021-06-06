@@ -9,7 +9,7 @@
 
 Lee was born with deuteranopia and protanopia, commonly referred to as red/green color blindness. He has difficulty distinguishing among items that are red, green, orange, and brown, all of which appear kind of a murky brown.
 
-Lee discovered that shopping for clothes online is actually an advantage over going to physical stores. In addition to just showing pictures of items in the various colors offered, his favorite sites include color labels making coordinating what goes together much easier. Sometimes when checking out though, the required fields and error messages are notated with a red outline and Lee has to pay special attention to identify them. He's noticed lately, however, that a lot of sites are getting better about using a secondary notation like an asterisk for required fields and bold text or an arrow pointing to errors and this really helps a lot. 
+Lee discovered that shopping for clothes online is actually an advantage over going to physical stores. In addition to just showing pictures of items in the various colors offered, his favorite sites include color labels making coordinating what goes together much easier. Sometimes when checking out though, the required fields and error messages are notated with a red outline and Lee has to pay special attention to identify them. He's noticed lately, however, that a lot of sites are getting better about using a secondary notation like an asterisk for required fields and bold text or an arrow pointing to errors. This really helps a lot. 
 
 Lee plays in a various fantasy football leagues with his friends and workmates. Sometimes there can be problems with the way these sites use color to differentiate between teams, player positions and whether or not players are selected for his team. As a result, he tends to prefer certain Fantasy Football apps over others which means he has to try and convince friends to play using the same app.
 
@@ -25,17 +25,17 @@ There are several accessibility settings on both his computer and mobile that Le
 
 **Problem:** When I select a color choice there is nothing to help me differentiate between the colors.
 
-**Works well:** The color choices are shown with a descriptive name. The good sites have a link to a slightly longer description of the colour.
+**Works well:** Color choices are shown with a descriptive name. The good sites have a link to a slightly longer description of the colour.
 
-**Problem:** When filling out a form online, required fields are marked with a red outline. Also if there's an error, they note where it is with a red outline.
+**Problem:** When filling out a form online, required fields and errors are marked with a red outline. 
 
-**Works well:** In addition to color, use an asterisk or words to idenfity required fields and errors.
+**Works well:** In addition to color, an asterisk or words are used to identify required fields and errors.
 
 **Problem:** When I play an online game, enemies are marked with a red circle and friends marked with a green circle and I can't tell the difference.
 
 **Works well:** Enemies are also marked with a symbol/use a red triangle so I can easily identify them.
 
-**Problem:** When I am reading news articles with data charts, I can't understand the charts as the columns aren't labelled clearly
+**Problem:** When I am reading news articles with data charts, I can't understand the charts as the columns aren't labelled clearly.
 
 **Works well:** The columns are directly labelled or use a texture as well as colour.
 
