@@ -4,7 +4,7 @@
 
 ## Description
 
-Middle school student with attention deficit hyperactivity disorder and dyslexia
+Preety is a middle school student who has dyslexia and attention deficit hyperactivity disorder (ADHD). The ADHD makes it hard for her to pay attention and focus on her schoolwork, something she really needs to do to keep up with her classmates. Reading is especially difficult. Pretty often has to read the same passage 2 or 3 times to fully comprehend its meaning but sometimes she is so figity 
 
 ## Technologies or adaptations used
 
