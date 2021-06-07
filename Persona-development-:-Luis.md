@@ -4,7 +4,7 @@
 
 ## Description
 
-Luis was born with Down syndrome and has mild to moderate cognitive delay. Due to his distinct facial appearance and difficulties with speech, many people underestimate Luis' intellience and capabilities. Even though he has difficulty expressing himself, Luis understands a great deal. He learned basic computer skills in vocational school and since then, he has taught himself how to use websites to order groceries and maintain his bank account, among other things. Now he would like a job as a [research assistant]. (I'D LIKE A PROFESSION THAT UTILIZES WEBSITES SO WE CAN USE ALL THOSE GREAT WCAG PRINCIPLES)
+Luis was born with Down syndrome and has mild to moderate cognitive delay. Due to his distinct facial appearance and difficulties with speech, many people underestimate Luis' intellience and capabilities. Even though he has difficulty expressing himself, Luis understands a great deal. He learned basic computer skills in vocational school and since then, he has taught himself how to use websites to order groceries and maintain his bank account, among other things. 
 
 https://www.nchpad.org/1415/6299/Employment~in~Adults~with~Down~Syndrome
 
