@@ -6,6 +6,8 @@
 
 Kaseem is a teenager who is deaf and recently became legally blind too, which means she can see only small portions of a screen and read text when it is significantly enlarged.
 
+https://www.nationaldb.org/info-center/deaf-blindness-overview/
+
 ## Technologies or adaptations used
 
 * [Braille (Perception)](https://www.w3.org/WAI/people-use-web/tools-techniques/#perception)
