@@ -13,7 +13,7 @@ Lee discovered that shopping for clothes online is actually an advantage over go
 
 Lee plays in a various fantasy football leagues with his friends and workmates. Sometimes there can be problems with the way these sites use color to differentiate between teams, player positions and whether or not players are selected for his team. As a result, he tends to prefer certain Fantasy Football apps over others which means he has to try and convince friends to play using the same app.
 
-## Technologies or adaptations used
+## Technologies or adaptations used [need to look at this section KW]
 
 There are several accessibility settings on both his computer and mobile that Lee has found can help in different situations. For example, sometimes reducing transparency, increasing contrast, and inverting the colors on the display make subtle color differences stand out more.
 
