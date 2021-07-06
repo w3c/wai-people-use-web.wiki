@@ -9,6 +9,8 @@ Kaseem is a teenager who is deaf and recently became legally blind too, which me
 * https://www.nationaldb.org/info-center/deaf-blindness-overview/
 * http://aadb.org/factsheets/db_communications.html
 * http://www.deaf-blind.org/
+* https://deafblind.org.uk/about-us/our-stories/
+* http://www.bbc.co.uk/ouch/features/my_story_deafblind_street_attack.shtml
 
 ## Technologies or adaptations used
 
