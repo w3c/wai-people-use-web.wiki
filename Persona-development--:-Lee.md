@@ -25,7 +25,7 @@ There are several accessibility settings on both his computer and mobile that Le
 
 **Problem:** When I select a color choice there is nothing to help me differentiate between the colors.
 
-**Works well:** Color choices are shown with a descriptive name. The good sites have a link to a slightly longer description of the colour.
+**Works well:** Color choices are shown with a descriptive name. The good sites have a link to a slightly longer description of the colour. (JAYNE: I'M NOT SURE WHAT A LONGER DESCRIPTION OF COLOUR WOULD BE. CAN WE INCLUDE AN EXAMPLE?)
 
 **Problem:** When filling out a form online, required fields and errors are marked with a red outline. 
 
@@ -35,16 +35,16 @@ There are several accessibility settings on both his computer and mobile that Le
 
 **Works well:** Enemies are also marked with a symbol/use a red triangle so I can easily identify them.
 
-**Problem:** When I am reading news articles with data charts, I can't understand the charts as the columns aren't labelled clearly.
+**Problem:** Charts sometimes identify the different columns of data by colour. 
 
-**Works well:** The columns are directly labelled or use a texture as well as colour.
+**Works well:** Data columns are labelled or use a texture in addition to colour.
 
 ## Related resources
 
 * Perspective video: [Colors with good contrast](https://www.w3.org/WAI/perspective-videos/contrast/)
 * Getting started: [Provide sufficient contrast between foreground and background](https://www.w3.org/WAI/tips/designing/#provide-sufficient-contrast-between-foreground-and-background)
 * Easy check: [Contrast ratio (“color contrast”)](https://www.w3.org/WAI/test-evaluate/preliminary/#contrast)
-* Cite the incidence of color blindness
+* In men, the prevalence of color blindness is around 5.0% to 8.0%, while in women the prevalence is only 0.5% to 1.0%. (https://www.news-medical.net/health/Color-Blindness-Prevalence.aspx)
 
 ## Related principles/success criteria
 
