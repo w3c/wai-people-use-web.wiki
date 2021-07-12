@@ -8,6 +8,8 @@ Preety is a middle school student who has dyslexia and attention deficit hyperac
 
 Preety's college has recently transitioned to using digital textbooks. This has been a huge improvement for Preety who can now use her text-to-speech software to aid her understanding of what are sometimes complex texts. Preety also uses the web for research. Unfortunately, her experience on the web can be varied. Often sites contain distracting content such as animated advertisments and graphics which she can find distracting.
 
+Preety also experiences problems with sites where the navigation of the site is unclear. She finds it much easier to use sites which include functions such as a sitemap, breadcrumb trails or a search function. Preety has difficulty with spelling so benefits from search functionality which suggests alternative spellings and error corrections.
+
 ## Technologies or adaptations used
 
 * [Captions (Perception)](https://www.w3.org/WAI/people-use-web/tools-techniques/#perception)
