@@ -39,6 +39,10 @@ Outside of work Ilya tends to use her mobile phone or tablet much more than a la
 
 **Works well:** When website pages are consistent. The links are all in the same place and things that sound the same in my screen reader behave the same on different pages.
 
+**Problem:** Sometimes when I fill in a form on a website it won't let me submit it and it isn't clear why not.
+
+**Works well:** Sites which have clear error messages and instructions on how to correct my mistake.
+
 ## Related resources
 
 * Perspective video: []()
