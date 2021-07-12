@@ -3,7 +3,7 @@
 > Most people don't realise that sign language is a completely different language. I can read text but it is hard as I am always translating from my native language. While she can hear some sounds, she does not hear enough to understand speech.
 
 ## Description
-Martine is 62 years old and is a mature student, taking online courses. She has been deaf since birth. She learned to lip read as a young child. The university where Martine studies provides sign language interpreters and Communication Access Realtime Translation (CART) however this captioning is not always present on video and other media content. When someone is speaking on screen, she can lip read, however a lot of the content has audio tracks over imagery, making it hard for her to follow without captions.
+Martine is 62 years old and is a mature student, taking online courses. She has been deaf since birth. She learned to lip read as a young child. The university where Martine studies provides sign language interpreters and Communication Access Realtime Translation (CART); however, this captioning is not always present on video and other media content. When someone is speaking on screen, she can lip read, however a lot of the content has audio tracks over imagery, making it hard for her to follow without captions.
 
 The university is now working to caption all content across their curriculum, however it is a lengthy process. As more and more content is captioned, Martine is finding it easier to complete her studies remotely.
 
@@ -18,6 +18,22 @@ Martine prefers written content to have good structure and headings with minimal
 * [Sign language (Presentation)](https://www.w3.org/WAI/people-use-web/tools-techniques/#presentation)
 
 ## Barrier examples
+
+**Problem:** I love that my classes are recorded and available online so I can review them as many times as I need but sometimes the captions don't convey the exact words of what the instructor is saying, especially in some of my more technical classes.
+
+**Works well:** It really works well when the captioner gets to know the material so they don't miss words.
+
+**Problem:** When watching movies online, the captions often appear on top of the video. This not only obscures the video but it makes the captions hard to read over a background that is constantly changing.
+
+**Works well:** Captions appear at the bottom of the screen against a solid color background that offers good contrast between the captions and background.
+
+**Problem:** Some classes record the instructor speaking. This is great because I am very adept at lip reading but the camera is often too far away.
+
+**Works well:** The camera is positioned to focus in on the instructor's face.
+
+**Problem:** When reading the news online, there isn't an option for me to understand what the speaker is saying.
+
+**Works well:** Provide options: sign language, captions, or focus in on the speaker. At the very least, provide me with a transcript. I'm very adaptable.
 
 ## Related resources
 
