@@ -4,16 +4,13 @@
 
 ## Description
 
-Kaseem is a teenager who was born with typical vision and hearing and became deaf-blind after getting sick with meningitis when she was 1 1/2. Kaseem has some residual vision and can see small portions of a computer screen when it is significantly enlarged. This includes captions and transcripts for any audio content. Kaseem communicates using sign language and likes watching videos that are signed.
+Kaseem is a teenager who was born deaf and with typical vision. She recently became legally blind too. Kaseem has some residual vision and can see small portions of a computer screen when it is significantly enlarged. She communicates using sign language and a portable electronic Braille device.
 
-In addition to enlarging content, Kaseem uses inverse video and colour filters to improve the contrast of the display.
+As a high school senior, Kaseem is thinking about what she wants to do in the future. She is considering different colleges in the hopes of studying the history of fashion. She is trying to find out about how the college presents teaching material for students and is in contact with a few colleges to discuss captions and transcripts of audio-visual content. She is also keen to understand whether the college websites will work with her Braille display. She has had problems in the past being able to submit coursework because the form buttons weren't recognised by here device. Kaseem’s also has a portable electronic Braille notetaker includes a calendar, e-mail, web browsing, and note-taking functionality which she wants to make sure can be integrated with the college systems.
 
-* https://remarkable-people.simplecast.com/episodes/haben-girma-lawyer-activist-and-advocate-for-equal-opportunities-for-people-with-disabilities (JAYNE: JUST FOUND THIS INTERVIEW WITH HABIN GIRMA; MAYBE SOMETHING WE CAN USE FOR KASEEM)
-* https://www.nationaldb.org/info-center/deaf-blindness-overview/
-* http://aadb.org/factsheets/db_communications.html
-* http://www.deaf-blind.org/
-* https://deafblind.org.uk/about-us/our-stories/
-* http://www.bbc.co.uk/ouch/features/my_story_deafblind_street_attack.shtml
+Kaseem enjoys getting out and about with her friends and uses public transport a lot. She will plan out her route before heading out and then use her mobile device to track where she is and where she needs to be. The biggest problem she has with this is that the bus schedules don't respond well to being zoomed. When she enlarges the text it doesn't reflow or wrap properly. This means some of the text gets hidden and she has to scroll a lot around the page. Maps can be really hard as well but she does have an app that gives route instructions in text as well as displaying the route on a map.
+
+Some of the places, particularly galleries, that Kaseem visits have started implementing beacons that her mobile can pick up. These are fantastic as they help Kaseem know where she is but also provide information about the displays that are more useful for her. She has emailed her local transport providers to suggest that these would make life easier for her if they were included in stations and at stops.
 
 ## Technologies or adaptations used
 
@@ -72,6 +69,13 @@ In addition to enlarging content, Kaseem uses inverse video and colour filters t
 ## Personal details
 
 * In high school
+
+* https://remarkable-people.simplecast.com/episodes/haben-girma-lawyer-activist-and-advocate-for-equal-opportunities-for-people-with-disabilities (JAYNE: JUST FOUND THIS INTERVIEW WITH HABIN GIRMA; MAYBE SOMETHING WE CAN USE FOR KASEEM)
+* https://www.nationaldb.org/info-center/deaf-blindness-overview/
+* http://aadb.org/factsheets/db_communications.html
+* http://www.deaf-blind.org/
+* https://deafblind.org.uk/about-us/our-stories/
+* http://www.bbc.co.uk/ouch/features/my_story_deafblind_street_attack.shtml
 
 ## What myth or stereotype does this persona address?
 
