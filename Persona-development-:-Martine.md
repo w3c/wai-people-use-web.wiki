@@ -31,7 +31,7 @@ Martine prefers written content to have good structure and headings with minimal
 
 **Works well:** The camera is positioned to focus in on the instructor's face.
 
-**Problem:** When reading the news online, there isn't an option for me to understand what the speaker is saying.
+**Problem:** When watching a news program online, there isn't an option for me to understand what the speaker is saying.
 
 **Works well:** Provide options: sign language, captions, or focus in on the speaker. At the very least, provide me with a transcript. I'm very adaptable.
 
