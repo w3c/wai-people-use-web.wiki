@@ -43,6 +43,10 @@ Outside of work Ilya tends to use her mobile phone or tablet much more than a la
 
 **Works well:** Sites which have clear error messages and instructions on how to correct my mistake.
 
+**Problem:** There are times when content on a website changes but I don't always know about it.
+
+**Works well:** It's great when my screen reader alerts me to changes on the page that I'm visiting.
+
 ## Related resources
 
 * Perspective video: []()
