@@ -27,13 +27,13 @@ Outside of work Ilya tends to use her mobile phone or tablet much more than a la
 
 ## Barrier examples
 
-Problem:
+Problem: I can't easily scan a page to find things that might be of interest to me.
 
-Works well:
+Works well: When sites are laid out using properly marked up headings and paragraphs, I can use hot keys in my screen reader to quickly jump from one heading or paragraph to another, stopping at anything that sounds interesting.
 
-Problem:
+Problem: Sometimes I can't control things on websites such as buttons and links. I can hear they are there but I can't press them.
 
-Works well:
+Works well: When I can use the keyboard to navigate to things and press return to select them without having to get someone to help me.
 
 Problem:
 
