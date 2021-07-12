@@ -35,6 +35,8 @@ Preety also experiences problems with sites where the navigation of the site is 
 
 ## Related resources
 
+Perspectives video
+
 ## Related principles
 
 * [Text alternatives for non-text content (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#alternatives)
