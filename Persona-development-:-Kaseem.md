@@ -8,6 +8,7 @@ Kaseem is a teenager who was born with typical vision and hearing and became dea
 
 In addition to enlarging content, Kaseem uses inverse video and colour filters to improve the contrast of the display.
 
+* https://remarkable-people.simplecast.com/episodes/haben-girma-lawyer-activist-and-advocate-for-equal-opportunities-for-people-with-disabilities (JAYNE: JUST FOUND THIS INTERVIEW WITH HABIN GIRMA; MAYBE SOMETHING WE CAN USE FOR KASEEM)
 * https://www.nationaldb.org/info-center/deaf-blindness-overview/
 * http://aadb.org/factsheets/db_communications.html
 * http://www.deaf-blind.org/
