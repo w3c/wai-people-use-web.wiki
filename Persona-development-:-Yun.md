@@ -12,8 +12,6 @@ Like many older people, Yun has difficulty reading small text. He stopped buying
 
 For all of the benefits of using the computer to read the news and stay active in his field, Yun finds CAPTCHAs particularly difficult. These are common when he is signing up to new websites. If the CAPTCHA uses distorted text, he has trouble making it out and if it requires him to select certain images, the pictures are usually not clearly rendered. He's tried using the sound CAPTCHAs but finds them even more difficult even though he has no hearing loss. Yun prefers sites that send him a code that he needs to enter.
 
-What more...shopping, social media??? Scenario to address his short term memory loss??
-
 ## Technologies or adaptations used
 
 * [Screen magnification (Presentation)](https://www.w3.org/WAI/people-use-web/tools-techniques/#presentation)
