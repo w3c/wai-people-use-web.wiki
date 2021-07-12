@@ -33,6 +33,14 @@ For all of the benefits of using the computer to read the news and stay active i
 
 **Works well**: When I resize a website using my browser the text is all still available and is presented in a longer thinner column that doesn't need to be scrolled sideways.
 
+**Problem:** When my screen is magnified, animations are very distracting because I don't get the full context of what is going on.
+
+**Works well:** Allow me to stop any animation on the screen so I can concentrate on what I'm looking at.
+
+**Problem:** Online tables sometimes have a lot of space between the columns and when I'm zoomed it, I have scroll from left to right to see all of the content and I often miss the association from one column to the next.
+
+**Works well:** Make tables to be compact so I can see the information in multiple columns at once without have to scroll horizontally.
+
 ## Related resources
 
 * Making Content Usable for People with Cognitive and Learning Disabilities: [Gopal: A Retired Lawyer with Dementia](https://raw.githack.com/w3c/coga/consistency_checks/content-usable/index.html#gopal-a-retired-lawyer-with-dementia)
