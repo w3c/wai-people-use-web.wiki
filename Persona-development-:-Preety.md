@@ -4,7 +4,9 @@
 
 ## Description
 
-Preety is a middle school student who has dyslexia and attention deficit hyperactivity disorder (ADHD). The ADHD makes it hard for her to pay attention and focus on her schoolwork, something she really needs to do to keep up with her classmates. Reading is especially difficult. Pretty often has to read the same passage 2 or 3 times to fully comprehend its meaning but sometimes she is so figity 
+Preety is a middle school student who has dyslexia and attention deficit hyperactivity disorder (ADHD). The ADHD makes it hard for her to pay attention and focus on her schoolwork, something she really needs to do to keep up with her classmates. Reading is especially difficult. Pretty often has to read the same passage 2 or 3 times to fully comprehend its meaning but sometimes she is so fidgety.
+
+Preety's college has recently transitioned to using digital textbooks. This has been a huge improvement for Preety who can now use her text-to-speech software to aid her understanding of what are sometimes complex texts. Preety also uses the web for research. Unfortunately, her experience on the web can be varied. Often sites contain distracting content such as animated advertisments and graphics which she can find distracting.
 
 ## Technologies or adaptations used
 
