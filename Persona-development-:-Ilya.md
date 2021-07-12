@@ -27,17 +27,17 @@ Outside of work Ilya tends to use her mobile phone or tablet much more than a la
 
 ## Barrier examples
 
-Problem: I can't easily scan a page to find things that might be of interest to me.
+**Problem:** I can't easily scan a page to find things that might be of interest to me.
 
-Works well: When sites are laid out using properly marked up headings and paragraphs, I can use hot keys in my screen reader to quickly jump from one heading or paragraph to another, stopping at anything that sounds interesting.
+**Works well:** When sites are laid out using properly marked up headings and paragraphs, I can use hot keys in my screen reader to quickly jump from one heading or paragraph to another, stopping at anything that sounds interesting.
 
-Problem: Sometimes I can't control things on websites such as buttons and links. I can hear they are there but I can't press them.
+**Problem:** Sometimes I can't control things on websites such as buttons and links. I can hear they are there but I can't press them.
 
-Works well: When I can use the keyboard to navigate to things and press return to select them without having to get someone to help me.
+**Works well:** When I can use the keyboard to navigate to things and press return to select them without having to get someone to help me.
 
-Problem:
+**Problem:** I need to create a mental image of how a website is laid out. If that changes from page to page then it really slows me down.
 
-Works well:
+**Works well:** When website pages are consistent. The links are all in the same place and things that sound the same in my screen reader behave the same on different pages.
 
 ## Related resources
 
