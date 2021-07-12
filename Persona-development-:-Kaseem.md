@@ -4,7 +4,9 @@
 
 ## Description
 
-Kaseem is a teenager who is deaf and recently became legally blind too, which means she can see only small portions of a screen and read text when it is significantly enlarged.
+Kaseem is a teenager who was born with typical vision and hearing and became deaf-blind after getting sick with meningitis when she was 1 1/2. Kaseem has some residual vision and can see small portions of a computer screen when it is significantly enlarged. This includes captions and transcripts for any audio content. Kaseem communicates using sign language and likes watching videos that are signed.
+
+In addition to enlarging content, Kaseem uses inverse video and colour filters to improve the contrast of the display.
 
 * https://www.nationaldb.org/info-center/deaf-blindness-overview/
 * http://aadb.org/factsheets/db_communications.html
