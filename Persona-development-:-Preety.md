@@ -1,6 +1,6 @@
 ## Quote ideas
 
-> The screen reader helps me focus on what I am reading. I don't use it all the time but for long text it is super helpful
+> My screen reader helps me focus on what I am reading. I don't use it all the time but for long text it is super helpful
 
 ## Description
 
@@ -27,13 +27,13 @@ Preety experiences problems with sites where the navigation of the site is uncle
 
 ## Barrier examples
 
-**Problem:** I have difficulty with spelling and sometimes misspell words. Sometimes I don't get the search results I'm looking for.
+Spelling suggestions
+: **Problem:** I have difficulty with spelling and sometimes misspell words. Sometimes I don't get the search results I'm looking for.
+: **Works well:** I like when search tools offer alternative spellings or alternative search suggestions instead of just returning no results.
 
-**Works well:** I like when search tools offer alternative spellings or alternative search suggestions instead of just returning no results.
-
-**Problem:** Banner ads and popups can be distracting for me, especially if they contain moving text or images.
-
-**Works well:** It's great when I can turn off these images and also any background audio. If the site includes controls to allow me to do that then that's great. Even better if I can turn these off using an ad blocker in my browser.
+Distracting pop-ups
+: **Problem:** Banner ads and popups can be distracting for me, especially if they contain moving text or images.
+: **Works well:** It's great when I can turn off these images and also any background audio. If the site includes controls to allow me to do that then that's great. Even better if I can turn these off using an ad blocker in my browser.
 
 ## Related resources
 
