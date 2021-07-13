@@ -19,21 +19,21 @@ Martine prefers written content to have good structure and headings with minimal
 
 ## Barrier examples
 
-**Problem:** I love that my classes are recorded and available online so I can review them as many times as I need but sometimes the captions don't convey the exact words of what the instructor is saying, especially in some of my more technical classes.
+Inaccurate captions
+: **Problem:** I love that my classes are recorded and available online but sometimes the captions don't convey the exact words that the instructor is saying, especially in some of my more technical classes.
+: **Works well:** When the captioner gets to know the material so they don't miss words or make mistakes.
 
-**Works well:** It really works well when the captioner gets to know the material so they don't miss words.
+Design of captions
+: **Problem:** When watching movies online, the captions often appear on top of the video. This obscures the video and makes the captions hard to read over a background that is constantly changing.
+: **Works well:** Captions appear at the bottom of the screen against a solid color background that offers good contrast between the captions and background.
 
-**Problem:** When watching movies online, the captions often appear on top of the video. This not only obscures the video but it makes the captions hard to read over a background that is constantly changing.
+Good camera position for speaker
+: **Problem:** Some classes record the instructor speaking. This is great because I am good at lip reading but the camera is often too far away.
+: **Works well:** The camera is positioned to focus in on the instructor's face.
 
-**Works well:** Captions appear at the bottom of the screen against a solid color background that offers good contrast between the captions and background.
-
-**Problem:** Some classes record the instructor speaking. This is great because I am very adept at lip reading but the camera is often too far away.
-
-**Works well:** The camera is positioned to focus in on the instructor's face.
-
-**Problem:** When watching a news program online, there isn't an option for me to understand what the speaker is saying.
-
-**Works well:** Provide options: sign language, captions, or focus in on the speaker. At the very least, provide me with a transcript. I'm very adaptable.
+No alternative for audio
+: **Problem:** When watching a news program online, there isn't an option for me to understand what the speaker is saying.
+: **Works well:** Provide audio alternatives such as sign language, captions or transcript. If there is a speaker in camera, focus in on the speaker.
 
 ## Related resources
 
