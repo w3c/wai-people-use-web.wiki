@@ -28,17 +28,17 @@ Getting a mobile phone was a huge deal for Luis. He finds apps that have fewer o
 
 ## Barrier examples
 
-**Problem:** When I follow several links, sometimes I feel lost and I just want to get back to where I started.
+Breadcrumb trail
+: **Problem:** When I follow several links, sometimes I feel lost and I just want to get back to where I started.
+: **Works well:** A breadcrumb at the top of the page that shows all of the pages I was on helps me feel oriented and lets me go back to a familiar page.
 
-**Works well:** A breadcrumb at the top of the page that shows all of the pages I was on helps me feel oriented and lets me go back to a familiar page.
+Plain language
+: **Problem:** Sometimes when I'm looking something up, I don't understand the words they use.
+: **Works well:** If simpler words can be used, use them. If there aren't simpler words, give me a definition or point me to a glossary. Avoid the use of acronyms and abbreviations.
 
-**Problem:** Sometimes when I'm looking something up, I don't understand the words they use.
-
-**Works well:** If simpler words can be used, use them. If there aren't simpler words, give me a definition or point me to a glossary. Avoid the use of acronyms and abbreviations.
-
-**Problem:** Designers like to get fancy with links and sometimes it's hard to figure out the difference between the links and highlighted text or headings.
-
-**Works well:** Use blue underlined text for unvisited links and purple for visited links.
+Clear link styling
+: **Problem:** Designers like to get fancy with links and sometimes it's hard to figure out the difference between the links and highlighted text or headings.
+: **Works well:** Use blue underlined text for unvisited links and purple for visited links.
 
 ## Related resources
 
