@@ -6,7 +6,7 @@
 
 ## Description
 
-Non-verbal autism - not likely to persist into adulthood if the adult requires medium support
+Early non-verbal autism - addressed with early childhood support, may still have some issues with communication
 
 Works part-time as a data entry clerk - struggles if the interface changes, or if asked to do tasks that use parts of the system that haven't been used much
 
