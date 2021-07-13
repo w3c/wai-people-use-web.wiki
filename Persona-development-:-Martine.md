@@ -3,6 +3,7 @@
 > Most people don't realise that sign language is a completely different language. I can read text but it is hard as I am always translating from my native language. While she can hear some sounds, she does not hear enough to understand speech.
 
 ## Description
+
 Martine is 62 years old and is a mature student, taking online courses. She has been deaf since birth. She learned to lip read as a young child. The university where Martine studies provides sign language interpreters and Communication Access Realtime Translation (CART); however, this captioning is not always present on video and other media content. When someone is speaking on screen, she can lip read, however a lot of the content has audio tracks over imagery, making it hard for her to follow without captions.
 
 The university is now working to caption all content across their curriculum, however it is a lengthy process. As more and more content is captioned, Martine is finding it easier to complete her studies remotely.
@@ -19,21 +20,21 @@ Martine prefers written content to have good structure and headings with minimal
 
 ## Barrier examples
 
-**Problem:** I love that my classes are recorded and available online so I can review them as many times as I need but sometimes the captions don't convey the exact words of what the instructor is saying, especially in some of my more technical classes.
+Inaccurate captions
+: **Problem:** Sometimes the captions on my class videos don't convey the exact words of what the instructor is saying, especially in some of my more technical classes.
+: **Works well:** The captioner gets to know the material so they don't miss words or make mistakes.
 
-**Works well:** It really works well when the captioner gets to know the material so they don't miss words.
+Presentation of captions
+: **Problem:** When watching movies online, the captions over the picture. This obscures the video and makes the captions hard to read over a background that is constantly changing.
+: **Works well:** Captions appear at the bottom of the screen against a solid color background that offers good contrast between the captions and background.
 
-**Problem:** When watching movies online, the captions often appear on top of the video. This not only obscures the video but it makes the captions hard to read over a background that is constantly changing.
+Good camera position for speaker
+: **Problem:** Some classes record the instructor speaking but the camera is too far away to allow for lip reading.
+: **Works well:** The camera is positioned to focus in on the instructor's face.
 
-**Works well:** Captions appear at the bottom of the screen against a solid color background that offers good contrast between the captions and background.
-
-**Problem:** Some classes record the instructor speaking. This is great because I am very adept at lip reading but the camera is often too far away.
-
-**Works well:** The camera is positioned to focus in on the instructor's face.
-
-**Problem:** When watching a news program online, there isn't an option for me to understand what the speaker is saying.
-
-**Works well:** Provide options: sign language, captions, or focus in on the speaker. At the very least, provide me with a transcript. I'm very adaptable.
+No audio alternative
+: **Problem:** When watching a news program online, there are no captions, sign language or view of the speaker.
+: **Works well:** Provide audio alternatives such as sign language, captions or transcript. If there is a speaker in camera, focus in on the speaker.
 
 ## Related resources
 
