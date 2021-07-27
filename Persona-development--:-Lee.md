@@ -46,6 +46,8 @@ There are several accessibility settings on both his computer and mobile that Le
 * Easy check: [Contrast ratio (“color contrast”)](https://www.w3.org/WAI/test-evaluate/preliminary/#contrast)
 * In men, the prevalence of color blindness is around 5.0% to 8.0%, while in women the prevalence is only 0.5% to 1.0%. (https://www.news-medical.net/health/Color-Blindness-Prevalence.aspx)
 
+* Tips: 
+
 ## Related principles/success criteria
 
 * [Content is easier to see and hear](https://www.w3.org/WAI/fundamentals/accessibility-principles/#distinguishable)
