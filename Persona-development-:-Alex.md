@@ -50,7 +50,7 @@ Outside of work, Alex finds his mobile device easier to use than the computer be
 * [Easy Checks: Keyboard access and visual focus](https://www.w3.org/WAI/test-evaluate/preliminary/#interaction)
 * [Easy Checks: Forms, labels, and errors](https://www.w3.org/WAI/test-evaluate/preliminary/#forms)
 
-* Tips:[Provide clear and consistent navigation options] (https://www.w3.org/WAI/tips/designing/#provide-clear-and-consistent-navigation-options)
+* Tips: [Provide clear and consistent navigation options](https://www.w3.org/WAI/tips/designing/#provide-clear-and-consistent-navigation-options)
 
 
 ## Related principles
