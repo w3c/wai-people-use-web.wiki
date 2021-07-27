@@ -43,10 +43,14 @@ There are several accessibility settings on both his computer and mobile that Le
 
 * Perspective video: [Colors with good contrast](https://www.w3.org/WAI/perspective-videos/contrast/)
 * Getting started: [Provide sufficient contrast between foreground and background](https://www.w3.org/WAI/tips/designing/#provide-sufficient-contrast-between-foreground-and-background)
+* Tips: [Provide sufficient contast between foreground and background](https://www.w3.org/WAI/tips/designing/#provide-sufficient-contrast-between-foreground-and-background)
+* Tips: [Don't use color alone to convey information] (https://www.w3.org/WAI/tips/designing/#dont-use-color-alone-to-convey-information)
+* Tips: [Ensure that interactive elements are easy to identify] (https://www.w3.org/WAI/tips/designing/#ensure-that-interactive-elements-are-easy-to-identify)
 * Easy check: [Contrast ratio (“color contrast”)](https://www.w3.org/WAI/test-evaluate/preliminary/#contrast)
-* In men, the prevalence of color blindness is around 5.0% to 8.0%, while in women the prevalence is only 0.5% to 1.0%. (https://www.news-medical.net/health/Color-Blindness-Prevalence.aspx)
+* In men, the prevalence of color blindness is around 5.0% to 8.0%, while in women the prevalence is only 0.5% to 1.0%. (https://www.news-medical.net/health/Color-Blindness-Prevalence.aspx) (JAYNE: THIS DOESN'T SEEM TO BELONG HERE)
 
-* Tips: 
+
+
 
 ## Related principles/success criteria
 
