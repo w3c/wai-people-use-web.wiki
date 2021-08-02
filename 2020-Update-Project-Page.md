@@ -91,6 +91,9 @@ Points for review (dates TBC):
 * [https://github.com/w3c/wai-people-use-web/wiki/Persona-gap-analysis persona gap analysis]
 ** [https://github.com/w3c/wai-people-use-web/wiki/Questions-from-gap-analysis questions from gap analysis]
 
+Other:
+* [old project page](https://www.w3.org/WAI/EO/changelogs/cl-PWD-Use-Web>)
+
 
 
 
