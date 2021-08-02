@@ -43,7 +43,7 @@ Tables don't zoom well
 
 ## Related resources
 
-* Making Content Usable for People with Cognitive and Learning Disabilities: [Gopal: A Retired Lawyer with Dementia](https://raw.githack.com/w3c/coga/consistency_checks/content-usable/index.html#gopal-a-retired-lawyer-with-dementia)
+* Making Content Usable for People with Cognitive and Learning Disabilities: [Gopal: A Retired Lawyer with Dementia](https://www.w3.org/TR/coga-usable/#gopal-a-retired-lawyer-with-dementia)
 
 ## Related principles
 
