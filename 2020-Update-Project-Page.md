@@ -1,26 +1,14 @@
+Existing resource: [How People with Disabilities Use the Web](https://www.w3.org/WAI/people-use-web/)
+
 # Requirements Analysis
 
-## Purpose
+## Purpose/Goals/Objectives
 
-Review and update the [How People with Disabilities Use the Web](https://www.w3.org/WAI/people-use-web/) resource.
-
-## Background
-
-There is an opportunity to review and update the resource to better reflect mobile web usage which is much more prevalent than when this resource was developed. There is also a need to explore how cognitive impairments are covered within the resource, and work with the COGA Task Force to better integrate with Making Content Usable for People with Cognitive and Learning Disabilities. The impact of broader WAI design and tone changes also need to be explored to determine how to better reflect the new style in this resource.
-
-## Objectives
-
-* Review stories and barriers and update to incorporate more on mobile usage
-* Update how people with cognitive and learning disabilities are covered across the resource, and align with [Making Content Usable for People with Cognitive and Learning Disabilities](https://www.w3.org/TR/coga-usable/) in coordination with the COGA Task Force
-* Make more personal possibly including quotes
-* Explore how the resource is presented
-* Align with the development of the new [How People with Disabilities Use the Web videos](https://www.w3.org/WAI/EO/wiki/Video-Based_Resources#Deliverable_3_.28Mar_2021.29:_How_People_with_Disabilities_Use_the_Web)
-* Connect into other newer resources such as perspectives videos
-* Update for WCAG 2.1 and 2.2 (see [Notes on 2.1/2.2 updates](https://github.com/w3c/wai-people-use-web/pull/76/files)
+@@ _[ e.g., see https://www.w3.org/WAI/EO/wiki/Accessibility_and_Inclusive_Design/Requirements_Analysis ]_
 
 ## Audience
 
-Previous audience focused on designers and developers but this has shifted to a broader audience.
+Previous audience focused on designers and developers, and it has shifted to a broader audience. _[slh not sure about that previous audience?]_
 
 Primary audience for this resource:
 
@@ -32,6 +20,24 @@ Secondary audiences for this resource:
 * Accessibility specialists looking for materials to support advocacy work
 * Developers and testers looking to understand how assistive technology is used
 * Developers looking to understand how success criteria related to lived experience
+
+<hr>
+
+# 2020-2021 Update Project
+
+## Background
+
+There is an opportunity to review and update the resource to better reflect mobile web usage which is much more prevalent than when this resource was developed. There is also a need to explore how cognitive impairments are covered within the resource, and work with the COGA Task Force to better integrate with Making Content Usable for People with Cognitive and Learning Disabilities. The impact of broader WAI design and tone changes also need to be explored to determine how to better reflect the new style in this resource.
+
+## Approach
+
+* Review stories and barriers and update to incorporate more on mobile usage
+* Update how people with cognitive and learning disabilities are covered across the resource, and align with [Making Content Usable for People with Cognitive and Learning Disabilities](https://www.w3.org/TR/coga-usable/) in coordination with the COGA Task Force
+* Make more personal possibly including quotes
+* Explore how the resource is presented
+* Align with the development of the new [How People with Disabilities Use the Web videos](https://www.w3.org/WAI/EO/wiki/Video-Based_Resources#Deliverable_3_.28Mar_2021.29:_How_People_with_Disabilities_Use_the_Web)
+* Connect into other newer resources such as perspectives videos
+* Update for WCAG 2.1 and 2.2 (see [Notes on 2.1/2.2 updates](https://github.com/w3c/wai-people-use-web/pull/76/files)
 
 ## Scope
 
@@ -50,7 +56,7 @@ Recommendations will be confined to the objectives as outlined above and any fee
 
 ## Project Plan
 
-_Target publication date: by mid-November._
+_Target publication date: <s>by mid-November 2020</s> in 2021 along with [videos](https://www.w3.org/WAI/EO/wiki/Video-Based_Resources)._
 
 This is an early draft for planning purposes. This will be refined within the next week.
 
