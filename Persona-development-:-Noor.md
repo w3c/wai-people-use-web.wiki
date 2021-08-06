@@ -51,6 +51,12 @@ Changes elsewhere on a page
 
 ## Related resources
 
+* Perspective video: [Video Captions](https://www.w3.org/WAI/perspective-videos/captions/)
+* Tips: [Create transcripts and captions for multimedia](https://www.w3.org/WAI/tips/writing/#create-transcripts-and-captions-for-multimedia)
+* Tips: [Include image and media alternative in your design](https://www.w3.org/WAI/tips/designing/#include-image-and-media-alternatives-in-your-design)
+* Tips: [Provide controls for content that starts automatically](https://www.w3.org/WAI/tips/designing/#provide-controls-for-content-that-starts-automatically)
+* Tips: [Write code that adapts to the user's technology](https://www.w3.org/WAI/tips/developing/#write-code-that-adapts-to-the-users-technology)
+
 ## Related principles
 
 * [Text alternatives for non-text content (Perceivable)](https://www.w3.org/WAI/fundamentals/accessibility-principles/#alternatives)
