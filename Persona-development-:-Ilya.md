@@ -28,47 +28,42 @@ Outside of work Ilya tends to use her mobile phone or tablet much more than a la
 ## Barrier examples
 
 Good use of headings
+
 : **Problem:** I can't easily scan a page to find things that might be of interest to me.
 : **Works well:** When sites are laid out using properly marked up headings and paragraphs, I can use hot keys in my screen reader to quickly jump from one heading or paragraph to another, stopping at anything that sounds interesting.
 
 Keyboard navigation
+
 : **Problem:** Sometimes I can't control things on websites such as buttons and links. I can hear they are there but I can't press them.
+
 : **Works well:** When I can use the keyboard to navigate to things and press return to select them without having to get someone to help me.
 
 Consistent layout
+
 : **Problem:** I need to create a mental image of how a website is laid out. If that changes from page to page then it really slows me down.
+
 : **Works well:** When website pages are consistent. The links are all in the same place and things that sound the same in my screen reader behave the same on different pages.
 
 Clear error messages
+
 : **Problem:** Sometimes when I fill in a form on a website it won't let me submit it and it isn't clear why not.
+
 : **Works well:** Sites which have clear error messages and instructions on how to correct my mistake.
 
 Changes elsewhere on a page
+
 : **Problem:** There are times when content on a website changes but I don't always know about it.
+
 : **Works well:** It's great when my screen reader alerts me to changes on the page that I'm visiting.
 
 ## Related resources
 
 * Perspective video: []()
-* Tips: [Provide informative, unique page titles](https://www.w3.org/WAI/tips/writing/#provide-informative-unique-page-titles)
-* Tips: [Use headings to convey meaning and structure](https://www.w3.org/WAI/tips/writing/#use-headings-to-convey-meaning-and-structure)
-* Tips: [Make link text meaningful](https://www.w3.org/WAI/tips/writing/#make-link-text-meaningful)
 * Tips: [Write meaningful text alternatives for images](https://www.w3.org/WAI/tips/writing/#write-meaningful-text-alternatives-for-images)
-* Tips: [Create transcripts and captions for multimedia](https://www.w3.org/WAI/tips/writing/#create-transcripts-and-captions-for-multimedia)
-* Tips: [Ensure that interactive elements are easy to identify](https://www.w3.org/WAI/tips/designing/#ensure-that-interactive-elements-are-easy-to-identify)
-* Tips: [Provide clear and consistent navigation options](https://www.w3.org/WAI/tips/designing/#provide-clear-and-consistent-navigation-options)
-* Tips: [Provide easily identifiable feedback](https://www.w3.org/WAI/tips/designing/#provide-easily-identifiable-feedback)
-* Tips: [Include image and media alternatives in your desing](https://www.w3.org/WAI/tips/designing/#include-image-and-media-alternatives-in-your-design)
-* Tips: [Provide controls for content that starts automatically](https://www.w3.org/WAI/tips/designing/#provide-controls-for-content-that-starts-automatically)
 * Tips: [Associate a label with every form control](https://www.w3.org/WAI/tips/developing/#associate-a-label-with-every-form-control)
-* Tips: [Include alternative text for images](https://www.w3.org/WAI/tips/developing/#include-alternative-text-for-images)
-* Tips: [Identify page language and language changes](https://www.w3.org/WAI/tips/developing/#identify-page-language-and-language-changes)
-* Tips: [Use mark-up to convey meaning and structure](https://www.w3.org/WAI/tips/developing/#use-mark-up-to-convey-meaning-and-structure)
-* Tips: [Reflect the rading order in the code order](https://www.w3.org/WAI/tips/developing/#reflect-the-reading-order-in-the-code-order)
-* Tips: [Write code that adapts to the user's technology](https://www.w3.org/WAI/tips/developing/#write-code-that-adapts-to-the-users-technology)
-* Tips: [Provide meaning for non-standard interactive elements](https://www.w3.org/WAI/tips/developing/#provide-meaning-for-non-standard-interactive-elements)
+* Tips: [Use headings to convey meaning and structure](https://www.w3.org/WAI/tips/writing/#use-headings-to-convey-meaning-and-structure)
 * Tips: [Ensure that all interactive elements are keyboard accessible](https://www.w3.org/WAI/tips/developing/#ensure-that-all-interactive-elements-are-keyboard-accessible)
-* Tips: [Avoid CAPTCHA where possible](https://www.w3.org/WAI/tips/developing/#avoid-captcha-where-possible)
+* Tips: [Make link text meaningful](https://www.w3.org/WAI/tips/writing/#make-link-text-meaningful)
 
 ## Related principles
 
@@ -86,6 +81,23 @@ Changes elsewhere on a page
 ***
 
 # Working materials
+
+## Secondary resources
+
+* Tips: [Provide informative, unique page titles](https://www.w3.org/WAI/tips/writing/#provide-informative-unique-page-titles)
+* Tips: [Create transcripts and captions for multimedia](https://www.w3.org/WAI/tips/writing/#create-transcripts-and-captions-for-multimedia)
+* Tips: [Ensure that interactive elements are easy to identify](https://www.w3.org/WAI/tips/designing/#ensure-that-interactive-elements-are-easy-to-identify)
+* Tips: [Provide clear and consistent navigation options](https://www.w3.org/WAI/tips/designing/#provide-clear-and-consistent-navigation-options)
+* Tips: [Provide easily identifiable feedback](https://www.w3.org/WAI/tips/designing/#provide-easily-identifiable-feedback)
+* Tips: [Include image and media alternatives in your desing](https://www.w3.org/WAI/tips/designing/#include-image-and-media-alternatives-in-your-design)
+* Tips: [Provide controls for content that starts automatically](https://www.w3.org/WAI/tips/designing/#provide-controls-for-content-that-starts-automatically)
+* Tips: [Include alternative text for images](https://www.w3.org/WAI/tips/developing/#include-alternative-text-for-images)
+* Tips: [Identify page language and language changes](https://www.w3.org/WAI/tips/developing/#identify-page-language-and-language-changes)
+* Tips: [Use mark-up to convey meaning and structure](https://www.w3.org/WAI/tips/developing/#use-mark-up-to-convey-meaning-and-structure)
+* Tips: [Reflect the reading order in the code order](https://www.w3.org/WAI/tips/developing/#reflect-the-reading-order-in-the-code-order)
+* Tips: [Write code that adapts to the user's technology](https://www.w3.org/WAI/tips/developing/#write-code-that-adapts-to-the-users-technology)
+* Tips: [Provide meaning for non-standard interactive elements](https://www.w3.org/WAI/tips/developing/#provide-meaning-for-non-standard-interactive-elements)
+* Tips: [Avoid CAPTCHA where possible](https://www.w3.org/WAI/tips/developing/#avoid-captcha-where-possible)
 
 ## Personal details
 
