@@ -41,13 +41,13 @@ Outside of work, Alex finds his mobile device easier to use than the computer be
 
 ## Related resources
 
-* [Perspectives: Voice Recognition](https://www.w3.org/WAI/perspective-videos/voice/)
-* [Tips: Use headings to convey meaning and structure](https://www.w3.org/WAI/tips/writing/#use-headings-to-convey-meaning-and-structure)
-* [Tips: Make link text meaningful](https://www.w3.org/WAI/tips/writing/#make-link-text-meaningful)
+* Perspectives: [Voice Recognition](https://www.w3.org/WAI/perspective-videos/voice/)
+* Tips: [Use headings to convey meaning and structure](https://www.w3.org/WAI/tips/writing/#use-headings-to-convey-meaning-and-structure)
+* Tips: [Make link text meaningful](https://www.w3.org/WAI/tips/writing/#make-link-text-meaningful)
 interactive elements are easy to identify](https://www.w3.org/WAI/tips/designing/#ensure-that-interactive-elements-are-easy-to-identify)
-* [Tips: Associate a label with every form control](https://www.w3.org/WAI/tips/developing/#associate-a-label-with-every-form-control)
-* [Easy Checks: Keyboard access and visual focus](https://www.w3.org/WAI/test-evaluate/preliminary/#interaction)
-* [Easy Checks: Forms, labels, and errors](https://www.w3.org/WAI/test-evaluate/preliminary/#forms)
+* Tips: [Associate a label with every form control](https://www.w3.org/WAI/tips/developing/#associate-a-label-with-every-form-control)
+* Easy Checks: [Keyboard access and visual focus](https://www.w3.org/WAI/test-evaluate/preliminary/#interaction)
+* Easy Checks: [Forms, labels, and errors](https://www.w3.org/WAI/test-evaluate/preliminary/#forms)
 
 
 * Tips: [Provide clear and consistent navigation options](https://www.w3.org/WAI/tips/designing/#provide-clear-and-consistent-navigation-options)
