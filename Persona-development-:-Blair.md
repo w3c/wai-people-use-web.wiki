@@ -47,6 +47,7 @@ Lives with parents in a separate space, parents help daily with cooking and clea
 * Use simple sentences and bullets
 
 * ## Related resources
+* Perspective video: [Understandable Content](https://www.w3.org/WAI/perspective-videos/understandable/)
 * Tips: [Provide informative, unique page titles](https://www.w3.org/WAI/tips/writing/#provide-informative-unique-page-titles)
 * Tips: [Use headings to convey meaning and structure](https://www.w3.org/WAI/tips/writing/#use-headings-to-convey-meaning-and-structure)
 * Tips: [Make link text meaningful](https://www.w3.org/WAI/tips/writing/#make-link-text-meaningful)
