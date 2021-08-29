@@ -46,6 +46,7 @@ There are several accessibility settings on both his computer and mobile that Le
 * Tips: [Don't use color alone to convey information](https://www.w3.org/WAI/tips/designing/#dont-use-color-alone-to-convey-information)
 * Tips: [Ensure that interactive elements are easy to identify](https://www.w3.org/WAI/tips/designing/#ensure-that-interactive-elements-are-easy-to-identify)
 * Easy check: [Contrast ratio (“color contrast”)](https://www.w3.org/WAI/test-evaluate/preliminary/#contrast)
+* Easy check: [Forms, labels, and errors] (https://www.w3.org/WAI/test-evaluate/preliminary/#forms)
 
 
 
