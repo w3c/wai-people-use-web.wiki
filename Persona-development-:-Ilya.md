@@ -64,6 +64,10 @@ Changes elsewhere on a page
 * Tips: [Use headings to convey meaning and structure](https://www.w3.org/WAI/tips/writing/#use-headings-to-convey-meaning-and-structure)
 * Tips: [Ensure that all interactive elements are keyboard accessible](https://www.w3.org/WAI/tips/developing/#ensure-that-all-interactive-elements-are-keyboard-accessible)
 * Tips: [Make link text meaningful](https://www.w3.org/WAI/tips/writing/#make-link-text-meaningful)
+* Easy checks: [Image text alternatives ("alt text"](https://www.w3.org/WAI/test-evaluate/preliminary/#images)
+* Easy checks: [Forms, labels, and errors](https://www.w3.org/WAI/test-evaluate/preliminary/#forms)
+* Easy checks: [Multimedia (video, audio) alternatives](https://www.w3.org/WAI/test-evaluate/preliminary/#media)
+* Easy checks: [Basic Structure Check](https://www.w3.org/WAI/test-evaluate/preliminary/#structure)
 
 ## Related principles
 
