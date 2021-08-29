@@ -41,6 +41,7 @@ Clear link styling
 : **Works well:** Use blue underlined text for unvisited links and purple for visited links.
 
 ## Related resources
+* Perspective video: [Understandable Content](https://www.w3.org/WAI/perspective-videos/understandable/)
 * Tips: [Keep content clear and concise](https://www.w3.org/WAI/tips/writing/#keep-content-clear-and-concise)
 * Tips: [Ensure that interactive elements are easy to identify](https://www.w3.org/WAI/tips/designing/#ensure-that-interactive-elements-are-easy-to-identify)
 * Tips: [Provide clear and consistent navigation options](https://www.w3.org/WAI/tips/designing/#provide-clear-and-consistent-navigation-options)
