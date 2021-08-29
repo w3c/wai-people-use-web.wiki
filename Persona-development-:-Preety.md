@@ -53,6 +53,12 @@ Distracting pop-ups
 * Tips: [Ensure that form elements include clearly associated labels](https://www.w3.org/WAI/tips/designing/#ensure-that-form-elements-include-clearly-associated-labels)
 * Tips: [Provide easily identifiable feedback](https://www.w3.org/WAI/tips/designing/#provide-easily-identifiable-feedback)
 * Tips: [Use headings and spacing to group related content](https://www.w3.org/WAI/tips/designing/#use-headings-and-spacing-to-group-related-content)
+* Easy checks: [Image text alternatives ("alt text")](https://www.w3.org/WAI/test-evaluate/preliminary/#images)
+* Easy checks: [Headings](https://www.w3.org/WAI/test-evaluate/preliminary/#headings)
+* Easy checks: [Keyboard access and visual focus](https://www.w3.org/WAI/test-evaluate/preliminary/#interaction)
+* Easy checks: [Forms, labels, and errors](https://www.w3.org/WAI/test-evaluate/preliminary/#forms)
+* Easy checks: [Moving, Flashing, or Blinking Content](https://www.w3.org/WAI/test-evaluate/preliminary/#moving)
+* Easy checks: [Basic structure check](https://www.w3.org/WAI/test-evaluate/preliminary/#structure)
 
 ***
 
