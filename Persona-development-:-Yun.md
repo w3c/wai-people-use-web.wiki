@@ -44,6 +44,7 @@ Tables don't zoom well
 ## Related resources
 
 * Making Content Usable for People with Cognitive and Learning Disabilities: [Gopal: A Retired Lawyer with Dementia](https://www.w3.org/TR/coga-usable/#gopal-a-retired-lawyer-with-dementia)
+* Perspective video: [Large Links, Buttons, and Controls](https://www.w3.org/WAI/perspective-videos/controls/)
 * Tips: [Use headings to convey meaning and structure](https://www.w3.org/WAI/tips/writing/#use-headings-to-convey-meaning-and-structure)
 * Tips: [Make link text meaningful](https://www.w3.org/WAI/tips/writing/#make-link-text-meaningful)
 * Tips: [Provide clear instructions](https://www.w3.org/WAI/tips/writing/#provide-clear-instructions)
