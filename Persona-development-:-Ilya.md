@@ -58,7 +58,7 @@ Changes elsewhere on a page
 
 ## Related resources
 
-* Perspective video: []()
+* Perspective video: [Text to Speech](https://www.w3.org/WAI/perspective-videos/speech/)
 * Tips: [Write meaningful text alternatives for images](https://www.w3.org/WAI/tips/writing/#write-meaningful-text-alternatives-for-images)
 * Tips: [Associate a label with every form control](https://www.w3.org/WAI/tips/developing/#associate-a-label-with-every-form-control)
 * Tips: [Use headings to convey meaning and structure](https://www.w3.org/WAI/tips/writing/#use-headings-to-convey-meaning-and-structure)
