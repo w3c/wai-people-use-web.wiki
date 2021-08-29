@@ -46,13 +46,11 @@ Outside of work, Alex finds his mobile device easier to use than the computer be
 * Tips: [Make link text meaningful](https://www.w3.org/WAI/tips/writing/#make-link-text-meaningful)
 interactive elements are easy to identify](https://www.w3.org/WAI/tips/designing/#ensure-that-interactive-elements-are-easy-to-identify)
 * Tips: [Associate a label with every form control](https://www.w3.org/WAI/tips/developing/#associate-a-label-with-every-form-control)
-* Easy Checks: [Keyboard access and visual focus](https://www.w3.org/WAI/test-evaluate/preliminary/#interaction)
-* Easy Checks: [Forms, labels, and errors](https://www.w3.org/WAI/test-evaluate/preliminary/#forms)
-
-
 * Tips: [Provide clear and consistent navigation options](https://www.w3.org/WAI/tips/designing/#provide-clear-and-consistent-navigation-options)
 * Tips: [Ensure that interactive elements are easy to identify](https://www.w3.org/WAI/tips/designing/#ensure-that-interactive-elements-are-easy-to-identify)
 * Tips: [Ensure that all interactive elements are keyboard accessible](https://www.w3.org/WAI/tips/developing/#ensure-that-all-interactive-elements-are-keyboard-accessible)
+* Easy Checks: [Keyboard access and visual focus](https://www.w3.org/WAI/test-evaluate/preliminary/#interaction)
+* Easy Checks: [Forms, labels, and errors](https://www.w3.org/WAI/test-evaluate/preliminary/#forms)
 
 
 ## Related principles
