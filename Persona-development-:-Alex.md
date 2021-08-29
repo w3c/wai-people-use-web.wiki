@@ -41,7 +41,7 @@ Outside of work, Alex finds his mobile device easier to use than the computer be
 
 ## Related resources
 
-* Perspectives: [Voice Recognition](https://www.w3.org/WAI/perspective-videos/voice/)
+* Perspective video: [Voice Recognition](https://www.w3.org/WAI/perspective-videos/voice/)
 * Tips: [Use headings to convey meaning and structure](https://www.w3.org/WAI/tips/writing/#use-headings-to-convey-meaning-and-structure)
 * Tips: [Make link text meaningful](https://www.w3.org/WAI/tips/writing/#make-link-text-meaningful)
 interactive elements are easy to identify](https://www.w3.org/WAI/tips/designing/#ensure-that-interactive-elements-are-easy-to-identify)
