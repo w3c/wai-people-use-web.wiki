@@ -18,28 +18,16 @@ See also [WCAG 2 Videos](https://wai-wcag-videos.netlify.app/overview/)
 
 # Progress
 
-Summary of progress for the working sections for each of the personas. Status is one of:
+Summary of progress for the working sections for each of the personas. 
 
-* Draft - Component is currently in draft stage
-* Ready for review - Ready for team review
-* Draft reviewed - Component has had a team review
-* Draft agreed - Draft of component is agreed by lead and ready for wider review
-* Finalised for EO - This is applicable for the whole persona rather than component parts
-* EO reviewed - This is applicable for the whole persona rather than component parts
-* Final - This is applicable for the whole persona rather than component parts
-
-Status may also include some specific notes as to what is currently required.
-
-|Persona   |Quotes   |Short   |Details   |Scenarios   |Myths   |Needs   |Impact   |Tech   |Resources   |Principles   |
-|---|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|:-:|
-|Lee       |Draft    |Draft   |Draft     |Draft       |Draft   |Draft   |Draft    |Draft  |Draft       |Draft        |
-|Alex      |Draft    |Draft   |Draft     |Draft       |Draft   |Draft   |Draft    |Draft  |Draft       |Draft        |
-|Martine   |Draft    |Draft   |Draft     |Draft       |Draft   |Draft   |Draft    |Draft  |Draft       |Draft        |
-|Ilya      |Draft    |Draft   |Draft     |Draft       |Draft   |Draft   |Draft    |Draft  |            |Draft        |
-|Preety    |Draft    |Draft   |Draft     |Draft       |Draft   |Draft   |Draft    |Draft  |            |Draft        |
-|Yun       |Draft    |Draft   |Draft     |Draft       |Draft   |Draft   |         |Draft  |Draft       |Draft        |
-|Luis      |Draft    |Draft   |Draft     |Draft       |Draft   |Draft   |Draft    |Draft  |            |             |
-
-# Notes
-
-* Myths - these could either be presented as the myth (that is the misconception, for example, older adults can't/don't/won't use digital technology) or the truth which the myth is based on (for example, red/green isn't the only type of color blindness). We need to be clear how we are presenting and using these - the myths aren't for inclusion as a section with in the final document but they do inform the writing of problem statements and detailed story.
+|Persona   |Status   |Notes   |
+|---|:-:|:-:|
+|Alex      |Draft    |Requires name change and complete rewrite   |
+|Blair     |Draft    |Requires name change  |
+|Ilya      |Mark implementing editorial fixes  |   |
+|Lee       |Editorial fixes complete   |Discussion on more realistic 'required fields' barrier required  |
+|Luis      |Jayne implementing editorial fixes   |Cognitive delay question to be addressed by including description of abilities   |
+|Martine   |Editorial fixes complete   |   |
+|Noor      |Kevin implementing editorial fixes    |Wholesale rewrite but shouldn't change core persona   |
+|Preety    |Jayne implementing editorial fixes    |   |
+|Yun       |Editorial fixes complete    |   |
