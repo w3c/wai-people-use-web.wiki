@@ -14,10 +14,6 @@ See also [WCAG 2 Videos](https://wai-wcag-videos.netlify.app/overview/)
 * [Preety](https://deploy-preview-113--wai-people-use-web.netlify.app/people-use-web/user-stories-eight)
 * [Yun](https://deploy-preview-113--wai-people-use-web.netlify.app/people-use-web/user-stories-nine)
 
-# Template
-
-* [Template](/w3c/wai-people-use-web/wiki/Persona-development--:-Template)
-
 # Progress
 
 Summary of progress for the working sections for each of the personas. 
