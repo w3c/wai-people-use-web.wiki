@@ -4,13 +4,15 @@ See also [WCAG 2 Videos](https://wai-wcag-videos.netlify.app/overview/)
 
 # Content
 
-* [Lee](/w3c/wai-people-use-web/wiki/Persona-development--:-Lee)
-* [Alex](/w3c/wai-people-use-web/wiki/Persona-development--:-Alex)
-* [Martine](/w3c/wai-people-use-web/wiki/Persona-development--:-Martine)
-* [Ilya](/w3c/wai-people-use-web/wiki/Persona-development--:-Ilya)
-* [Preety](/w3c/wai-people-use-web/wiki/Persona-development--:-Preety)
-* [Yun](/w3c/wai-people-use-web/wiki/Persona-development--:-Yun)
-* [Luis](/w3c/wai-people-use-web/wiki/Persona-development--:-Luis)
+* [Alex](https://deploy-preview-113--wai-people-use-web.netlify.app/people-use-web/user-stories-one)
+* [Blair](https://deploy-preview-113--wai-people-use-web.netlify.app/people-use-web/user-stories-two)
+* [Ilya](https://deploy-preview-113--wai-people-use-web.netlify.app/people-use-web/user-stories-three)
+* [Lee](https://deploy-preview-113--wai-people-use-web.netlify.app/people-use-web/user-stories-four)
+* [Luis](https://deploy-preview-113--wai-people-use-web.netlify.app/people-use-web/user-stories-five)
+* [Martine](https://deploy-preview-113--wai-people-use-web.netlify.app/people-use-web/user-stories-six)
+* [Noor](https://deploy-preview-113--wai-people-use-web.netlify.app/people-use-web/user-stories-seven)
+* [Preety](https://deploy-preview-113--wai-people-use-web.netlify.app/people-use-web/user-stories-eight)
+* [Yun](https://deploy-preview-113--wai-people-use-web.netlify.app/people-use-web/user-stories-nine)
 
 # Template
 
