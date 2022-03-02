@@ -19,7 +19,7 @@ See also [WCAG 2 Videos](https://wai-wcag-videos.netlify.app/overview/)
 Summary of progress for the working sections for each of the personas. 
 
 |Persona   |Status   |Notes   |
-|---|:-:|:-:|
+|---|:--|:--|
 |Alex      |Draft    |Requires name change and complete rewrite   |
 |Blair     |Draft    |Requires name change  |
 |Ilya      |Mark implementing editorial fixes  |   |
