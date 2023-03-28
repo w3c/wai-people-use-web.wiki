@@ -1,6 +1,6 @@
 # Purpose
 
-The purpose of this project is to finalize the [2020 Update Project](https://github.com/w3c/wai-people-use-web/wiki/2020-Update-Project-Page) and merge with the [Videos Project](https://wai-people-use-web-videos.netlify.app/people-use-web/videos/), to update the existing [How People with Disabilities Use the Web](https://www.w3.org/WAI/people-use-web/) resource.
+The purpose of this project is to finalize the [2020 Update Project](https://github.com/w3c/wai-people-use-web/wiki/2020-Update-Project-Page) and merge with the [Videos Project](https://www.w3.org/WAI/EO/wiki/Video-Based_Resources/People_Use_Web_Videos_Project_Plan), to update the existing [How People with Disabilities Use the Web](https://www.w3.org/WAI/people-use-web/) resource.
 
 # Scope
 
@@ -9,7 +9,7 @@ The scope of this project includes:
 * Completing edits on the [existing draft pages](https://deploy-preview-113--wai-people-use-web.netlify.app/people-use-web/)
 * Addressing [open issues on these draft pages](https://github.com/w3c/wai-people-use-web/issues)
 * Integrating [existing videos](https://media.w3.org/wai/people-use-web/) in the resource
-* Making the necessary editorial adjustments
+* Aligning stories to match the [video scripts](https://wai-people-use-web-videos.netlify.app/people-use-web/videos/)
 * Making the necessary structural adjustments
 
 The scope of this project does _**not**_ include expanding or substantially revising this resource.
