@@ -20,7 +20,7 @@ The audience for the resulting resource is unchanged from the [2020 Update Proje
 
 # Approach
 
-The approach for this project involves:
+The approach for this project involves aligning the resource to the videos, which includes embedding each video on the associated page of the resource:
 
 * Phase 1: Align stories and videos
   * Review each story and associated video individually
