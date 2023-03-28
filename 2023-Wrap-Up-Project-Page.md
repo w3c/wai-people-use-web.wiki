@@ -36,7 +36,8 @@ The approach for this project involves aligning the resource to the videos, whic
 
 ## EOWG Approvals
 
-* Monkey Review of the **content** for each revised page
+* Starfish Review of the **content** for each revised page
+* Monkey Review of the **entire resource** put together
 * Butterfly Approval of the **entire resource** at the end
 
 # Timeline
