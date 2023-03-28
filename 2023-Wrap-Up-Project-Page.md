@@ -34,6 +34,11 @@ The approach for this project involves aligning the resource to the videos, whic
   * Review and update page order & navigation menus
   * Review and update cross-links across the resource
 
+## EOWG Approvals
+
+* Monkey Review of the **content** for each revised page
+* Butterfly Approval of the **entire resource** at the end
+
 # Timeline
 
 * Apr 2023: project begins
