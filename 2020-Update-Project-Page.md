@@ -4,7 +4,7 @@ Existing resource: [How People with Disabilities Use the Web](https://www.w3.org
 
 ## Purpose/Goals/Objectives
 
-@@ _[ e.g., see https://www.w3.org/WAI/EO/wiki/Accessibility_and_Inclusive_Design/Requirements_Analysis ]_
+@@ 
 
 ## Audience
 
